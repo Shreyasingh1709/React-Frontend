@@ -395,3 +395,12 @@
     transform: none;
   }
 }
+/* Remove navbar spacing from Login page */
+
+body:has(.login-page) {
+  padding-top: 0 !important;
+}
+
+.login-page {
+  margin-top: 0 !important;
+}

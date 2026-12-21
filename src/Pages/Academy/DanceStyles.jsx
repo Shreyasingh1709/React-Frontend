@@ -209,7 +209,7 @@ const AcademyDanceStyles = () => {
                   ?.scrollIntoView({ behavior: "smooth" })
               }
             >
-              Explore New Styles
+              Add New Styles
             </Button>
           </Box>
 

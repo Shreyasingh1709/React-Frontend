@@ -292,7 +292,7 @@ function Apply() {
             </Button>
 
             <Link
-              to="/student/academy-details"
+              to="/student/academies" 
               className="button-link button-secondary"
             >
               Back to Academy Details

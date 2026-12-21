@@ -2,13 +2,13 @@ import React from "react";
 import { Route, Routes } from "react-router-dom";
 import Homepage from "../Pages/Homepage";
 import Aboutpage from "../Pages/Aboutpage";
-import FAQ from "../Pages/FAQ";
-import PrivacyPolicy from "../Pages/PrivacyPolicy";
-import QuickEnquiry from "../Pages/QuickEnquiry";
-import TermsAndConditions from "../Pages/TermsAndCondition";
+
+import PublicPrivacyPolicy from "../Pages/PublicPrivacyPolicy";
+import PublicQuickEnquiry from "../Pages/PublicQuickEnquiry";
+
 import Academies from "../Pages/Academies";
 import AcademyDetails from "../Pages/AcademiesDetail";
-import Contact from "../Pages/Contact";
+
 import DanceStyles from "../Pages/DanceStyle";
 import Events from "../Pages/Events";
 import Login from "../Pages/Login";
@@ -37,19 +37,32 @@ import RhythmRootsDetail from "../Pages/Student/RhythmRootsDetail";
 import LasyaCentreDetail from "../Pages/Student/LasyaCentreDetail";
 import StudentEvents from "../Pages/Student/StudentEvents";
 import EventRegistration from "../Pages/Student/EventRegistration";
+import StudentContact from "../Pages/Student/StudentContact";
+import PublicContact from "../Pages/PublicContact";
+import AcademyContact from "../Pages/Academy/AcademyContact";
+import PublicFAQ from "../Pages/PublicFAQ";
+import PublicTermsAndConditions from "../Pages/Public T&C";
+import StudentTermsAndConditions from "../Pages/Student/StudentT&C";
+import AcademyFAQ from "../Pages/Academy/AcademyFAQ";
+import StudentFAQ from "../Pages/Student/StudentFAQ";
+import AcademyTermsAndConditions from "../Pages/Academy/AcademyT&C";
+import StudentPrivacyPolicy from "../Pages/Student/StudentPrivacyPolicy";
+import AcademyPrivacyPolicy from "../Pages/Academy/AcademyPrivacyPolicy";
+import StudentQuickEnquiry from "../Pages/Student/StudentQuickEnquiry";
+import AcademyQuickEnquiry from "../Pages/Academy/AcademyQuickEnquiry";
 function AppRoutes() {
     return (
         <Routes>
             <Route path="/" element = {<Homepage />} /> 
             <Route path="/about" element = {<Aboutpage />} />
-            <Route path="/faq" element = {<FAQ />} />
-            <Route path="/privacy-policy" element = {<PrivacyPolicy />} />
-            <Route path="/quick-enquiry" element = {<QuickEnquiry/>} />
-            <Route path="/terms-and-conditions" element = {<TermsAndConditions/>} />
+            <Route path = "/faq" element = {<PublicFAQ />} />
+            <Route path="/privacy-policy" element = {<PublicPrivacyPolicy />} />
+            <Route path="/quick-enquiry" element = {<PublicQuickEnquiry />} />
+           <Route path = "terms-and-conditions" element = {<PublicTermsAndConditions />} />
             <Route path="/about" element = {<Aboutpage />} />
             <Route path="/academies" element ={<Academies />} />
             <Route path = "/academies/:id" element = {<AcademyDetails/>} />
-            <Route path = "contact" element = {<Contact />} />
+            <Route path = "/contact" element = {<PublicContact  />} />
             <Route path = "/dance-styles" element = {<DanceStyles />} />
             <Route path = "/events" element = {<Events />} />  
             <Route path = "/login" element = {<Login />} />
@@ -65,12 +78,12 @@ function AppRoutes() {
             <Route path = "/student/apply" element = {<Apply />} />
             <Route path = "/student/appointments" element = {<Appointments />} />
             <Route path = "/student/dance-styles"element = {<DanceStyle />} />
-            <Route path="student/edit-profile" element = {<EditProfile />} />
+            <Route path="/student/edit-profile" element = {<EditProfile />} />
             <Route path = "/student/payment" element = {<Payments />} />
             <Route path = "/student/profile" element = {<StudentProfile />} />
             <Route path = "/student/events" element = {<StudentEvents />} />
             <Route path ="/student/event-registration" element ={<EventRegistration />} />
-            <Route path = "academy/dashboard" element = {<AcademyDashboard />} />
+            <Route path = "/academy/dashboard" element = {<AcademyDashboard />} />
             <Route path = "/academy/applications" element = {<AcademyApplications />} />
             <Route path = "/academy/appointments" element={<AcademyAppointments />} />
             <Route path = "/academy/attendance" element = {<AcademyAttendance   />} />
@@ -78,6 +91,19 @@ function AppRoutes() {
             <Route path = "/academy/schedules" element={<AcademySchedules />} />
             <Route path = "/academy/students" element = {<AcademyStudents />} />
             <Route path = "academy/dance-styles" element = {<AcademyDanceStyles />} />
+            {/* STUDENT HELP & SUPPORT */}
+            <Route path = "/student/contact" element = {<StudentContact />} />
+            <Route path="/student/quick-enquiry" element={<StudentQuickEnquiry />} />
+            <Route path="/student/faq" element={<StudentFAQ />} />
+            <Route path="/student/terms-and-conditions" element={<StudentTermsAndConditions />} />
+            <Route path="/student/privacy-policy" element={<StudentPrivacyPolicy />} />
+
+            {/* ACADEMY HELP & SUPPORT */}
+            <Route path = "/academy/contact" element = {<AcademyContact />} />
+            <Route path="/academy/quick-enquiry" element={<AcademyQuickEnquiry />} />
+            <Route path="/academy/faq" element={<AcademyFAQ />} />
+            <Route path="/academy/terms-and-conditions" element={<AcademyTermsAndConditions />} />
+            <Route path="/academy/privacy-policy" element={<AcademyPrivacyPolicy />} />
         </Routes>
     );
 }
