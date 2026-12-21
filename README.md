@@ -1,70 +1,224 @@
-# Getting Started with Create React App
+# Taalora – Dance School Management System
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+**Taalora** is a React-based Dance School Management System designed to connect students and dance academies through a user-friendly platform. It provides a centralized interface for exploring academies, discovering dance styles, managing student activities, and participating in dance events.
 
-## Available Scripts
+## 🌐 Live Demo
 
-In the project directory, you can run:
+**[Visit Taalora – Live Website](https://taalora-dance-school-management.netlify.app/)**
 
-### `npm start`
+## ✨ Features
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+- **Student Portal** – Access the student dashboard and manage student activities.
+- **Browse Academies** – Explore dance academies and view their individual details.
+- **Dance Styles** – Discover different dance forms and styles.
+- **Applications** – Access academy application-related pages.
+- **Appointments** – View and manage appointment-related activities.
+- **Payments** – Access the student payment section.
+- **Student Events** – Explore upcoming workshops, competitions, auditions, and performances.
+- **Event Registration** – Register for available dance events.
+- **Responsive Design** – User-friendly interface for different screen sizes.
+- **Navigation** – Smooth page navigation using React Router.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## 🛠️ Technologies Used
 
-### `npm test`
+- React.js
+- JavaScript
+- HTML5
+- CSS3
+- Material UI (MUI)
+- React Router DOM
+- Git and GitHub
+- Netlify (Deployment)
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## 📂 Project Structure
 
-### `npm run build`
+```text
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+React-Frontend/
+│
+├── public/
+│   └── (Public assets, index.html and favicon)
+│
+├── src/
+│   │
+│   ├── Assets/
+│   │   └── Css/
+│   │       │
+│   │       ├── About.css
+│   │       ├── Academies.css
+│   │       ├── AcademiesDetails.css
+│   │       ├── Common.css
+│   │       ├── Contact.css
+│   │       ├── DanceStyle.css
+│   │       ├── Events.css
+│   │       ├── FAQ.css
+│   │       ├── ForgetPassword.css
+│   │       ├── Home.css
+│   │       ├── Login.css
+│   │       ├── PrivacyPolicy.css
+│   │       ├── QuickEnquiry.css
+│   │       ├── TermsAndCondition.css
+│   │       │
+│   │       ├── AcademyCss/
+│   │       │   ├── AcademyPortal.css
+│   │       │   ├── Applications.css
+│   │       │   ├── Appointments.css
+│   │       │   ├── Attendance.css
+│   │       │   ├── DanceStyles.css
+│   │       │   ├── Dashboard.css
+│   │       │   ├── Payments.css
+│   │       │   ├── register.css
+│   │       │   ├── Schedules.css
+│   │       │   └── Students.css
+│   │       │
+│   │       └── StudentCss/
+│   │           ├── Academies.css
+│   │           ├── AcademiesDetail.css
+│   │           ├── Applications.css
+│   │           ├── Apply.css
+│   │           ├── Appointments.css
+│   │           ├── DanceStyles.css
+│   │           ├── Dashboard.css
+│   │           ├── EditProfile.css
+│   │           ├── EventRegistration.css
+│   │           ├── Payment.css
+│   │           ├── Profile.css
+│   │           ├── register.css
+│   │           ├── StudentEvents.css
+│   │           └── StudentPortal.css
+│   │
+│   ├── Components/
+│   │   ├── AcademyFooter.jsx
+│   │   ├── AcademyNavbar.jsx
+│   │   ├── Footer.jsx
+│   │   ├── Navbar.jsx
+│   │   ├── ScrollToTop.jsx
+│   │   ├── StudentFooter.jsx
+│   │   └── StudentNavbar.jsx
+│   │
+│   ├── Pages/
+│   │   │
+│   │   ├── Homepage.jsx
+│   │   ├── Aboutpage.jsx
+│   │   ├── Academies.jsx
+│   │   ├── AcademiesDetail.jsx
+│   │   ├── Contact.jsx
+│   │   ├── DanceStyle.jsx
+│   │   ├── Events.jsx
+│   │   ├── FAQ.jsx
+│   │   ├── ForgetPassword.jsx
+│   │   ├── Login.jsx
+│   │   ├── PrivacyPolicy.jsx
+│   │   ├── QuickEnquiry.jsx
+│   │   ├── TermsAndCondition.jsx
+│   │   │
+│   │   ├── Academy/
+│   │   │   ├── Applications.jsx
+│   │   │   ├── Appointments.jsx
+│   │   │   ├── Attendance.jsx
+│   │   │   ├── DanceStyles.jsx
+│   │   │   ├── Dashboard.jsx
+│   │   │   ├── Payment.jsx
+│   │   │   ├── register.jsx
+│   │   │   ├── Schedules.jsx
+│   │   │   └── Students.jsx
+│   │   │
+│   │   └── Student/
+│   │       ├── Academy.jsx
+│   │       ├── Application.jsx
+│   │       ├── Apply.jsx
+│   │       ├── Appointments.jsx
+│   │       ├── DanceStyles.jsx
+│   │       ├── Dashboard.jsx
+│   │       ├── EditProfile.jsx
+│   │       ├── EventRegistration.jsx
+│   │       ├── LasyaCentreDetail.jsx
+│   │       ├── NrityaKalaDetails.jsx
+│   │       ├── Payment.jsx
+│   │       ├── Profile.jsx
+│   │       ├── register.jsx
+│   │       ├── RhythmRootsDetail.jsx
+│   │       └── StudentEvents.jsx
+│   │
+│   ├── Routers/
+│   │   └── AppRoutes.jsx
+│   │
+│   ├── Sections/
+│   │   └── Home/
+│   │       ├── AboutSection.jsx
+│   │       ├── AcademySection.jsx
+│   │       ├── DanceStylesSection.jsx
+│   │       ├── EventsSection.jsx
+│   │       ├── HeroSection.jsx
+│   │       ├── HomeItWorksSection.jsx
+│   │       └── ManageAcademySection.jsx
+│   │
+│   ├── App.css
+│   ├── App.js
+│   ├── App.test.js
+│   ├── index.css
+│   ├── index.js
+│   ├── logo.svg
+│   ├── reportWebVitals.js
+│   └── setupTests.js
+│
+├── package.json
+├── package-lock.json
+├── .gitignore
+└── README.md
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+```
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## 🚀 Getting Started
 
-### `npm run eject`
+Follow these steps to run the project locally.
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+### 1. Clone the Repository
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+```bash
+git clone https://github.com/Shreyasingh1709/React-Frontend.git
+```
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+### 2. Navigate to the Project Folder
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+```bash
+cd React-Frontend
+```
 
-## Learn More
+### 3. Install Dependencies
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+```bash
+npm install
+```
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+### 4. Start the Development Server
 
-### Code Splitting
+```bash
+npm start
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+The application will run locally at:
 
-### Analyzing the Bundle Size
+`http://localhost:3000`
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+### 5. Create a Production Build
 
-### Making a Progressive Web App
+```bash
+npm run build
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+## 🌍 Deployment
 
-### Advanced Configuration
+The application is deployed using **Netlify**.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+**Live URL:** https://taalora-dance-school-management.netlify.app/
 
-### Deployment
+## 👩‍💻 Developer
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+**Shreya Singh**
 
-### `npm run build` fails to minify
+GitHub: [Shreyasingh1709](https://github.com/Shreyasingh1709)
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+---
+
+*Built with React.js for the Taalora Dance School Management System.*
