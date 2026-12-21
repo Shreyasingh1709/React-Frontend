@@ -1,0 +1,180 @@
+/* =========================================
+   ACADEMY ATTENDANCE PAGE
+========================================= */
+
+.academy-attendance-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #fdfaff;
+  color: #2d1c36;
+}
+
+/* =========================================
+   MAIN CONTENT
+========================================= */
+
+.academy-attendance-main {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 45px 28px 60px;
+  box-sizing: border-box;
+  flex: 1;
+}
+
+.academy-attendance-header {
+  margin-bottom: 30px;
+}
+
+.academy-attendance-title {
+  margin-bottom: 10px !important;
+  color: #3b174d;
+  font-family: Georgia, serif !important;
+  font-size: 2rem !important;
+  font-weight: 700 !important;
+}
+
+.academy-attendance-description {
+  color: #5d4868;
+  font-size: 0.95rem !important;
+  line-height: 1.6 !important;
+}
+
+/* =========================================
+   ATTENDANCE TABLE
+========================================= */
+
+.academy-attendance-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  border: 1px solid #e7d7ee;
+  border-radius: 12px !important;
+  background: #ffffff !important;
+  box-shadow: 0 5px 20px rgba(45, 28, 54, 0.06) !important;
+}
+
+.academy-attendance-table-wrap .MuiTable-root {
+  min-width: 650px;
+  border-collapse: collapse;
+}
+
+.academy-attendance-table-wrap .MuiTableHead-root {
+  background: #f6eef9;
+}
+
+.academy-attendance-table-wrap
+  .MuiTableHead-root
+  .MuiTableCell-root {
+  padding: 18px 20px;
+  color: #3b174d;
+  font-size: 0.88rem;
+  font-weight: 700;
+  white-space: nowrap;
+  border-bottom: 1px solid #e7d7ee;
+}
+
+.academy-attendance-table-wrap
+  .MuiTableBody-root
+  .MuiTableCell-root {
+  padding: 19px 20px;
+  color: #2d1c36;
+  font-size: 0.9rem;
+  border-bottom: 1px solid #f0e7f3;
+  vertical-align: middle;
+}
+
+.academy-attendance-table-wrap
+  .MuiTableBody-root
+  .MuiTableRow-root:last-child
+  .MuiTableCell-root {
+  border-bottom: none;
+}
+
+.academy-attendance-table-wrap
+  .MuiTableBody-root
+  .MuiTableRow-root {
+  transition: background-color 0.2s ease;
+}
+
+.academy-attendance-table-wrap
+  .MuiTableBody-root
+  .MuiTableRow-root:hover {
+  background: #fdfaff;
+}
+
+/* =========================================
+   ATTENDANCE STATUS
+========================================= */
+
+.attendance-status {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 75px;
+  padding: 7px 14px;
+  border-radius: 20px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.attendance-status-present {
+  background: #e7f5eb;
+  color: #267442;
+}
+
+.attendance-status-absent {
+  background: #fdeaea;
+  color: #b52e38;
+}
+
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 900px) {
+  .academy-attendance-main {
+    padding: 35px 22px 45px;
+  }
+
+  .academy-attendance-title {
+    font-size: 1.8rem !important;
+  }
+}
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 600px) {
+  .academy-attendance-main {
+    padding: 28px 15px 40px;
+  }
+
+  .academy-attendance-header {
+    margin-bottom: 22px;
+  }
+
+  .academy-attendance-title {
+    font-size: 1.6rem !important;
+  }
+
+  .academy-attendance-description {
+    font-size: 0.88rem !important;
+  }
+
+  .academy-attendance-table-wrap {
+    border-radius: 9px !important;
+  }
+}
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .academy-attendance-table-wrap .MuiTableRow-root {
+    transition: none !important;
+  }
+}

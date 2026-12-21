@@ -1,0 +1,166 @@
+
+/* =====================================
+   QUICK ENQUIRY PAGE
+===================================== */
+
+.quick-enquiry-page {
+    width: 100%;
+    min-height: 70vh;
+    padding-bottom: 55px;
+    background-color: var(--bg-page);
+}
+
+/* PAGE HEADER */
+
+.quick-enquiry-page .page-header {
+    margin-bottom: 32px;
+    padding: 50px 20px 40px;
+    text-align: center;
+    background: linear-gradient(
+        180deg,
+        #ffffff 0%,
+        var(--bg-tint) 100%
+    );
+    border-bottom: 1px solid var(--border-subtle);
+}
+
+.quick-enquiry-page .quick-enquiry-title {
+    margin-bottom: 12px;
+    color: var(--purple-primary);
+    font-family: var(--font-serif);
+    font-size: clamp(28px, 3vw, 36px);
+    font-weight: 700;
+}
+
+.quick-enquiry-page .page-lead {
+    display: block;
+    width: 100%;
+    max-width: 650px;
+    margin: 0 auto !important;
+    color: var(--text-muted);
+    font-size: 16px;
+    line-height: 1.7;
+    text-align: center !important;
+}
+
+.quick-enquiry-page .page-header p:last-child {
+    margin-bottom: 0;
+    color: var(--text-muted);
+}
+
+/* FORM */
+
+.quick-enquiry-page .quick-enquiry-form {
+    width: calc(100% - 40px);
+    max-width: 720px;
+    margin: 0 auto;
+    padding: clamp(20px, 3vw, 28px);
+    background-color: var(--bg-surface);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-sm);
+}
+
+.quick-enquiry-page .quick-enquiry-form .MuiFormControl-root {
+    margin-top: 10px;
+    margin-bottom: 12px;
+}
+
+.quick-enquiry-page .quick-enquiry-form .MuiOutlinedInput-root {
+    border-radius: 8px;
+    background-color: var(--bg-surface);
+}
+
+.quick-enquiry-page .quick-enquiry-form .MuiOutlinedInput-notchedOutline {
+    border-color: var(--border-input);
+}
+
+.quick-enquiry-page .quick-enquiry-form .MuiOutlinedInput-root:hover .MuiOutlinedInput-notchedOutline {
+    border-color: var(--purple-primary);
+}
+
+.quick-enquiry-page .quick-enquiry-form .MuiOutlinedInput-root.Mui-focused .MuiOutlinedInput-notchedOutline {
+    border-color: var(--purple-primary);
+}
+
+.quick-enquiry-page .quick-enquiry-form .MuiInputLabel-root.Mui-focused {
+    color: var(--purple-primary);
+}
+
+/* SUBMIT BUTTON */
+
+.quick-enquiry-page .quick-enquiry-submit.MuiButton-root {
+    margin-top: 12px;
+    padding: 11px 22px;
+    background-color: var(--purple-primary);
+    border-radius: 8px;
+    color: #ffffff;
+    text-transform: none;
+    font-weight: 600;
+    box-shadow: none;
+}
+
+.quick-enquiry-page .quick-enquiry-submit.MuiButton-root:hover {
+    background-color: var(--purple-hover);
+    box-shadow: 0 6px 18px rgba(73, 25, 92, 0.22);
+}
+
+/* VALIDATION */
+
+.quick-enquiry-page .MuiFormHelperText-root {
+    margin-left: 0;
+    color: #d32f2f;
+}
+
+/* SUCCESS MESSAGE */
+
+.quick-enquiry-page .quick-enquiry-success {
+    margin-top: 18px;
+    padding: 12px 15px;
+    border: 1px solid #b7dfc2;
+    border-radius: 8px;
+    background-color: #f0faf3;
+    color: #24713b;
+    font-size: 14px;
+}
+
+/* BOTTOM FAQ LINK */
+
+.quick-enquiry-page .quick-enquiry-footer-text {
+    max-width: 720px;
+    margin: 24px auto 0;
+    padding: 0 10px;
+    color: var(--text-muted);
+}
+
+.quick-enquiry-page .quick-enquiry-footer-text a {
+    color: var(--purple-primary);
+    font-weight: 600;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.quick-enquiry-page .quick-enquiry-footer-text a:hover {
+    color: var(--purple-hover);
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 600px) {
+    .quick-enquiry-page .page-header {
+        padding: 38px 16px 30px;
+    }
+
+    .quick-enquiry-page .page-lead {
+        font-size: 14px;
+    }
+
+    .quick-enquiry-page .quick-enquiry-form {
+        width: calc(100% - 28px);
+        padding: 18px 14px;
+    }
+
+    .quick-enquiry-page .quick-enquiry-submit.MuiButton-root {
+        width: 100%;
+    }
+}

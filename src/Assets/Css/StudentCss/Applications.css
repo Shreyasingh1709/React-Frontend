@@ -1,0 +1,253 @@
+/* =========================================
+   TAALORA - STUDENT APPLICATIONS PAGE
+========================================= */
+
+.applications-page {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background: #fdfaff;
+}
+
+.applications-page .applications-main {
+    flex: 1;
+    width: 100%;
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 40px 28px;
+    box-sizing: border-box;
+}
+
+/* =========================================
+   PAGE HEADER
+========================================= */
+
+.applications-page .page-header {
+    margin-bottom: 30px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #e7d7ee;
+}
+
+.applications-page .page-header h1 {
+    margin: 0 0 10px;
+    color: #3b174d;
+    font-family: Georgia, serif;
+    font-size: 2.3rem;
+    font-weight: 700;
+}
+
+.applications-page .page-lead {
+    margin: 0;
+    color: #5d4868;
+    line-height: 1.7;
+}
+
+/* =========================================
+   APPLICATIONS TABLE
+========================================= */
+
+.applications-page .table-wrap {
+    width: 100%;
+    overflow-x: auto;
+    margin-bottom: 25px;
+    background: #ffffff;
+    border: 1px solid #e7d7ee;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(59, 23, 77, 0.06);
+}
+
+.applications-page .applications-table {
+    width: 100%;
+    min-width: 650px;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.applications-page .applications-table thead {
+    background: #63267b;
+}
+
+.applications-page .applications-table th {
+    padding: 17px 20px;
+    color: #ffffff;
+    font-size: 0.95rem;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.applications-page .applications-table td {
+    padding: 17px 20px;
+    color: #5d4868;
+    font-size: 0.94rem;
+    border-bottom: 1px solid #eee3f2;
+}
+
+.applications-page .applications-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.applications-page .applications-table tbody tr:hover {
+    background: #faf5fc;
+}
+
+/* =========================================
+   APPLICATION STATUS
+========================================= */
+
+.applications-page .application-status {
+    display: inline-block;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 0.82rem;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.applications-page .application-status.under-review {
+    color: #8a5a00;
+    background: #fff3cd;
+}
+
+.applications-page .application-status.accepted {
+    color: #176b3a;
+    background: #d9f2e2;
+}
+
+.applications-page .application-status.waitlisted {
+    color: #62418a;
+    background: #eee4fa;
+}
+
+/* =========================================
+   EMPTY APPLICATIONS MESSAGE
+========================================= */
+
+.applications-page .applications-empty {
+    padding: 25px;
+    margin: 0;
+    color: #5d4868;
+    text-align: center;
+}
+
+/* =========================================
+   BROWSE ACADEMIES BUTTON
+   PINK-PURPLE GRADIENT THEME
+========================================= */
+
+.applications-page .page-actions {
+    margin-top: 25px;
+}
+
+.applications-page .page-actions .button-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    min-width: 190px;
+    padding: 13px 25px;
+
+    color: #ffffff !important;
+
+    background: linear-gradient(
+        110deg,
+        #f472b6 0%,
+        #c052c9 48%,
+        #7626b8 100%
+    ) !important;
+
+    border: none;
+    border-radius: 9px;
+
+    font-size: 0.94rem;
+    font-weight: 700;
+    text-decoration: none;
+
+    box-shadow: 0 5px 18px rgba(192, 82, 201, 0.28);
+
+    transition: all 0.3s ease;
+}
+
+/* BUTTON HOVER */
+
+.applications-page .page-actions .button-link:hover {
+    color: #ffffff !important;
+
+    background: linear-gradient(
+        110deg,
+        #f98ac5 0%,
+        #ce62db 48%,
+        #873bd0 100%
+    ) !important;
+
+    box-shadow: 0 7px 24px rgba(192, 82, 201, 0.42);
+
+    transform: translateY(-2px);
+}
+
+/* BUTTON ACTIVE */
+
+.applications-page .page-actions .button-link:active {
+    transform: translateY(0);
+    box-shadow: 0 2px 9px rgba(192, 82, 201, 0.25);
+}
+
+/* BUTTON KEYBOARD FOCUS */
+
+.applications-page .page-actions .button-link:focus-visible {
+    outline: 3px solid rgba(192, 82, 201, 0.35);
+    outline-offset: 3px;
+}
+
+/* =========================================
+   TABLET RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 768px) {
+    .applications-page .applications-main {
+        padding: 32px 20px;
+    }
+
+    .applications-page .page-header h1 {
+        font-size: 2rem;
+    }
+
+    .applications-page .applications-table th,
+    .applications-page .applications-table td {
+        padding: 14px 16px;
+    }
+}
+
+/* =========================================
+   MOBILE RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 600px) {
+    .applications-page .applications-main {
+        padding: 26px 16px;
+    }
+
+    .applications-page .page-header h1 {
+        font-size: 1.8rem;
+    }
+
+    .applications-page .page-lead {
+        font-size: 0.92rem;
+    }
+
+    .applications-page .page-actions .button-link {
+        display: flex;
+        width: 100%;
+        box-sizing: border-box;
+        text-align: center;
+    }
+}
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+    .applications-page .page-actions .button-link {
+        transition: none !important;
+    }
+}

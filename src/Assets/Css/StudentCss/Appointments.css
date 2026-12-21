@@ -1,0 +1,327 @@
+
+/* ========================================
+   APPOINTMENTS PAGE
+======================================== */
+
+.appointments-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #fdfaff;
+  color: #2d1c36;
+}
+
+.appointments-main {
+  width: 100%;
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 40px 24px 60px;
+  flex: 1;
+  box-sizing: border-box;
+}
+
+/* ========================================
+   PAGE HEADER
+======================================== */
+
+.appointments-page .page-header {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.appointments-page .page-header h1 {
+  color: #3b174d;
+  font-size: 34px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.appointments-page .page-lead {
+  color: #5d4868;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+/* ========================================
+   APPOINTMENT CARDS
+======================================== */
+
+.appointment-card {
+  width: 100%;
+  box-sizing: border-box;
+  background: #ffffff;
+  border: 1px solid #e7d7ee;
+  border-radius: 14px;
+  padding: 30px;
+  margin-bottom: 30px;
+  box-shadow: 0 5px 20px rgba(59, 23, 77, 0.06);
+}
+
+.appointment-section-title {
+  color: #3b174d;
+  font-weight: 700 !important;
+  margin-bottom: 10px !important;
+}
+
+.appointment-description {
+  color: #5d4868;
+  font-size: 15px;
+  margin-bottom: 25px !important;
+}
+
+/* ========================================
+   APPOINTMENT FORM
+======================================== */
+
+.appointment-form {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  margin-top: 22px;
+}
+
+.appointment-form .MuiFormControl-root {
+  width: 100%;
+  margin: 0;
+}
+
+.appointment-form .MuiOutlinedInput-root {
+  border-radius: 8px;
+  background: #ffffff;
+}
+
+.appointment-form .MuiOutlinedInput-notchedOutline {
+  border-color: #ccb7d6;
+}
+
+.appointment-form .MuiOutlinedInput-root:hover
+.MuiOutlinedInput-notchedOutline {
+  border-color: #8f47ad;
+}
+
+.appointment-form .MuiOutlinedInput-root.Mui-focused
+.MuiOutlinedInput-notchedOutline {
+  border-color: #63267b;
+  border-width: 2px;
+}
+
+.appointment-form .MuiInputLabel-root {
+  color: #5d4868;
+  background: #ffffff;
+  padding: 0 5px;
+}
+
+.appointment-form .MuiInputLabel-root.Mui-focused {
+  color: #63267b;
+}
+
+/* ========================================
+   DATE AND TIME FIELDS
+======================================== */
+
+.appointment-date-field {
+  width: 100%;
+}
+
+.appointment-date-field .MuiFormControl-root {
+  width: 100%;
+}
+
+.appointment-date-field .MuiOutlinedInput-root {
+  min-height: 56px;
+  border-radius: 8px;
+  background: #ffffff;
+}
+
+.appointment-date-field .MuiOutlinedInput-notchedOutline {
+  border-color: #ccb7d6;
+}
+
+.appointment-date-field .MuiOutlinedInput-root:hover
+.MuiOutlinedInput-notchedOutline {
+  border-color: #8f47ad;
+}
+
+.appointment-date-field .MuiOutlinedInput-root.Mui-focused
+.MuiOutlinedInput-notchedOutline {
+  border-color: #63267b;
+  border-width: 2px;
+}
+
+/* Date and time input text */
+
+.appointment-date-field input[type="date"],
+.appointment-date-field input[type="time"] {
+  min-height: 24px;
+  padding: 16px 14px;
+  box-sizing: border-box;
+  font-family: inherit;
+  font-size: 15px;
+  color: #2d1c36;
+}
+
+/* Hide browser placeholder when field is not active */
+
+.appointment-date-field .date-time-inactive input {
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Show browser placeholder/value when field is active */
+
+
+
+/* Keep calendar and clock icons visible */
+
+.appointment-date-field input::-webkit-calendar-picker-indicator {
+  cursor: pointer;
+  opacity: 0.85;
+}
+
+/* ========================================
+   SUBMIT BUTTON
+======================================== */
+
+.appointment-submit-button {
+  align-self: flex-start;
+  min-width: 160px !important;
+  padding: 11px 25px !important;
+  background: #63267b !important;
+  color: #ffffff !important;
+  border-radius: 7px !important;
+  font-size: 15px !important;
+  font-weight: 600 !important;
+  text-transform: none !important;
+  box-shadow: none !important;
+  transition: background 0.3s ease;
+}
+
+.appointment-submit-button:hover {
+  background: #49195c !important;
+  box-shadow: none !important;
+}
+
+/* ========================================
+   EXISTING APPOINTMENTS TABLE
+======================================== */
+
+.existing-appointments {
+  margin-top: 35px;
+}
+
+.appointment-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  margin-top: 22px;
+}
+
+.appointment-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 650px;
+  text-align: left;
+}
+
+.appointment-table thead {
+  background: #3b174d;
+  color: #ffffff;
+}
+
+.appointment-table th {
+  padding: 16px;
+  font-size: 14px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.appointment-table td {
+  padding: 16px;
+  border-bottom: 1px solid #e7d7ee;
+  color: #4b3655;
+  font-size: 14px;
+}
+
+.appointment-table tbody tr:hover {
+  background: #f9f3fb;
+}
+
+.appointment-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+/* ========================================
+   APPOINTMENT STATUS
+======================================== */
+
+.appointment-status {
+  display: inline-block;
+  padding: 6px 13px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.appointment-status.confirmed {
+  background: #e5f5e9;
+  color: #23743a;
+}
+
+.appointment-status.requested {
+  background: #fff3d9;
+  color: #956300;
+}
+
+/* ========================================
+   EMPTY STATE
+======================================== */
+
+.no-appointments {
+  color: #5d4868;
+  padding: 20px 0;
+  font-size: 15px;
+}
+
+/* ========================================
+   RESPONSIVE DESIGN
+======================================== */
+
+@media (max-width: 768px) {
+  .appointments-main {
+    padding: 30px 16px 45px;
+  }
+
+  .appointments-page .page-header h1 {
+    font-size: 28px;
+  }
+
+  .appointment-card {
+    padding: 22px 18px;
+  }
+
+  .appointment-section-title {
+    font-size: 21px !important;
+  }
+
+  .appointment-submit-button {
+    width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .appointments-main {
+    padding: 25px 12px 35px;
+  }
+
+  .appointments-page .page-header h1 {
+    font-size: 25px;
+  }
+
+  .appointment-card {
+    padding: 18px 14px;
+  }
+
+  .appointment-description {
+    font-size: 14px;
+  }
+}

@@ -1,0 +1,191 @@
+
+/* ========================================
+   STUDENT DANCE STYLES PAGE
+======================================== */
+
+.student-dance-styles-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #fdfaff;
+  color: #2d1c36;
+}
+
+/* ========================================
+   MAIN CONTENT
+======================================== */
+
+.dance-styles-main {
+  width: 100%;
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 40px 24px 60px;
+  flex: 1;
+  box-sizing: border-box;
+}
+
+/* ========================================
+   PAGE HEADER
+======================================== */
+
+.student-dance-styles-page .page-header {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.student-dance-styles-page .page-header h1 {
+  color: #3b174d;
+  font-size: 34px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.student-dance-styles-page .page-lead {
+  color: #5d4868;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+/* ========================================
+   DANCE STYLES GRID
+======================================== */
+
+.dance-styles-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 30px;
+  width: 100%;
+}
+
+/* ========================================
+   DANCE STYLE CARD
+======================================== */
+
+.dance-style-card {
+  background: #ffffff;
+  border: 1px solid #e7d7ee;
+  border-radius: 14px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 5px 20px rgba(59, 23, 77, 0.06);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.dance-style-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(59, 23, 77, 0.12);
+}
+
+/* ========================================
+   DANCE IMAGES
+======================================== */
+
+.dance-style-image {
+  display: block;
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+  object-position: center;
+}
+
+/* ========================================
+   CARD CONTENT
+======================================== */
+
+.dance-style-card-body {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 24px;
+}
+
+.dance-style-card-body h2 {
+  color: #3b174d;
+  font-size: 23px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.dance-style-description {
+  color: #5d4868;
+  font-size: 15px;
+  line-height: 1.7;
+  margin-bottom: 22px !important;
+  flex: 1;
+}
+
+/* ========================================
+   FIND A CLASS BUTTON
+======================================== */
+
+.dance-style-actions {
+  margin-top: auto;
+  padding-top: 10px;
+}
+
+.dance-style-button {
+  background: #63267b !important;
+  color: #ffffff !important;
+  padding: 10px 24px !important;
+  border-radius: 7px !important;
+  font-size: 14px !important;
+  font-weight: 600 !important;
+  text-transform: none !important;
+  box-shadow: none !important;
+  transition: background 0.3s ease !important;
+}
+
+.dance-style-button:hover {
+  background: #49195c !important;
+  box-shadow: none !important;
+}
+
+/* ========================================
+   RESPONSIVE DESIGN
+======================================== */
+
+@media (max-width: 768px) {
+  .dance-styles-main {
+    padding: 30px 16px 45px;
+  }
+
+  .student-dance-styles-page .page-header h1 {
+    font-size: 28px;
+  }
+
+  .dance-styles-grid {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+
+  .dance-style-image {
+    height: 260px;
+  }
+}
+
+@media (max-width: 480px) {
+  .dance-styles-main {
+    padding: 25px 12px 35px;
+  }
+
+  .student-dance-styles-page .page-header h1 {
+    font-size: 25px;
+  }
+
+  .dance-style-card-body {
+    padding: 18px;
+  }
+
+  .dance-style-card-body h2 {
+    font-size: 21px;
+  }
+
+  .dance-style-image {
+    height: 220px;
+  }
+
+  .dance-style-button {
+    width: 100%;
+  }
+}

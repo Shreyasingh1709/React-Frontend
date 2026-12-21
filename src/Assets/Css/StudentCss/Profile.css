@@ -1,0 +1,194 @@
+
+/* ========================================
+   STUDENT PROFILE DISPLAY PAGE
+======================================== */
+
+.student-profile-display-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #fdfaff;
+  color: #2d1c36;
+}
+
+/* ========================================
+   MAIN CONTENT
+======================================== */
+
+.student-profile-display-main {
+  width: 100%;
+  max-width: 850px;
+  margin: 0 auto;
+  padding: 40px 24px 60px;
+  flex: 1;
+  box-sizing: border-box;
+}
+
+/* ========================================
+   PAGE HEADER
+======================================== */
+
+.student-profile-display-page .page-header {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.student-profile-display-page .page-header h1 {
+  color: #3b174d;
+  font-size: 34px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.student-profile-display-page .page-lead {
+  color: #5d4868;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+/* ========================================
+   PROFILE INFORMATION CARD
+======================================== */
+
+.student-profile-display-card {
+  width: 100%;
+  box-sizing: border-box;
+  background: #ffffff !important;
+  border: 1px solid #e7d7ee;
+  border-radius: 14px !important;
+  padding: 32px;
+  box-shadow: 0 5px 20px rgba(59, 23, 77, 0.06) !important;
+}
+
+/* ========================================
+   PROFILE INFORMATION LIST
+======================================== */
+
+.student-profile-info-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.student-profile-info-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 17px 12px;
+  border-bottom: 1px solid #eee4f2;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.student-profile-info-list li:last-child {
+  border-bottom: none;
+}
+
+.student-profile-info-list strong {
+  min-width: 145px;
+  color: #3b174d;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.student-profile-info-list span {
+  color: #5d4868;
+  overflow-wrap: anywhere;
+}
+
+/* ========================================
+   PROFILE ACTION BUTTONS
+======================================== */
+
+.student-profile-display-actions {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-top: 28px;
+}
+
+.profile-edit-button {
+  background: #63267b !important;
+  color: #ffffff !important;
+  padding: 11px 25px !important;
+  border-radius: 7px !important;
+  font-size: 15px !important;
+  font-weight: 600 !important;
+  text-transform: none !important;
+  box-shadow: none !important;
+}
+
+.profile-edit-button:hover {
+  background: #49195c !important;
+  box-shadow: none !important;
+}
+
+.profile-back-button {
+  color: #63267b !important;
+  border: 1px solid #63267b !important;
+  padding: 10px 25px !important;
+  border-radius: 7px !important;
+  font-size: 15px !important;
+  font-weight: 600 !important;
+  text-transform: none !important;
+}
+
+.profile-back-button:hover {
+  background: #f6eef9 !important;
+  border-color: #49195c !important;
+}
+
+/* ========================================
+   RESPONSIVE DESIGN
+======================================== */
+
+@media (max-width: 768px) {
+  .student-profile-display-main {
+    padding: 30px 16px 45px;
+  }
+
+  .student-profile-display-page .page-header h1 {
+    font-size: 28px;
+  }
+
+  .student-profile-display-card {
+    padding: 24px 20px;
+  }
+
+  .student-profile-info-list li {
+    padding: 15px 8px;
+  }
+}
+
+@media (max-width: 480px) {
+  .student-profile-display-main {
+    padding: 25px 12px 35px;
+  }
+
+  .student-profile-display-page .page-header h1 {
+    font-size: 25px;
+  }
+
+  .student-profile-display-card {
+    padding: 18px 14px;
+  }
+
+  .student-profile-info-list li {
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .student-profile-info-list strong {
+    min-width: auto;
+  }
+
+  .student-profile-display-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .profile-edit-button,
+  .profile-back-button {
+    width: 100%;
+  }
+}

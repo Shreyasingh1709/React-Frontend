@@ -1,0 +1,233 @@
+/* =========================================
+   ACADEMY APPLICATIONS PAGE
+========================================= */
+
+.academy-applications-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #fdfaff;
+  color: #2d1c36;
+}
+
+/* MAIN CONTENT */
+
+.academy-applications-main {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 45px 28px 60px;
+  box-sizing: border-box;
+  flex: 1;
+}
+
+.academy-applications-header {
+  margin-bottom: 30px;
+}
+
+.academy-applications-title {
+  margin-bottom: 10px !important;
+  color: #3b174d;
+  font-family: Georgia, serif !important;
+  font-size: 2rem !important;
+  font-weight: 700 !important;
+}
+
+.academy-applications-description {
+  color: #5d4868;
+  font-size: 0.95rem !important;
+  line-height: 1.6 !important;
+}
+
+/* APPLICATIONS TABLE */
+
+.academy-applications-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  border: 1px solid #e7d7ee;
+  border-radius: 12px !important;
+  background: #ffffff !important;
+  box-shadow: 0 5px 20px rgba(45, 28, 54, 0.06) !important;
+}
+
+.academy-applications-table-wrap .MuiTable-root {
+  min-width: 950px;
+  border-collapse: collapse;
+}
+
+.academy-applications-table-wrap .MuiTableHead-root {
+  background: #f6eef9;
+}
+
+.academy-applications-table-wrap .MuiTableHead-root .MuiTableCell-root {
+  padding: 18px 16px;
+  color: #3b174d;
+  font-size: 0.88rem;
+  font-weight: 700;
+  white-space: nowrap;
+  border-bottom: 1px solid #e7d7ee;
+}
+
+.academy-applications-table-wrap .MuiTableBody-root .MuiTableCell-root {
+  padding: 18px 16px;
+  color: #2d1c36;
+  font-size: 0.9rem;
+  border-bottom: 1px solid #f0e7f3;
+  vertical-align: middle;
+}
+
+.academy-applications-table-wrap
+  .MuiTableBody-root
+  .MuiTableRow-root:last-child
+  .MuiTableCell-root {
+  border-bottom: none;
+}
+
+.academy-applications-table-wrap
+  .MuiTableBody-root
+  .MuiTableRow-root {
+  transition: background-color 0.2s ease;
+}
+
+.academy-applications-table-wrap
+  .MuiTableBody-root
+  .MuiTableRow-root:hover {
+  background: #fdfaff;
+}
+
+/* CONTACT INFORMATION */
+
+.application-contact {
+  color: #5d4868;
+  font-size: 0.85rem !important;
+  line-height: 1.8 !important;
+  white-space: nowrap;
+}
+
+/* APPLICATION STATUS */
+
+.application-status {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6px 13px;
+  border-radius: 20px;
+  background: #fff4df;
+  color: #94620d;
+  font-size: 0.8rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+/* ACTION BUTTONS */
+
+.application-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  white-space: nowrap;
+}
+
+/* ACCEPT BUTTON - GRADIENT */
+
+.application-actions .application-accept-button {
+  min-width: 85px !important;
+  padding: 9px 16px !important;
+  border-radius: 8px !important;
+  background: linear-gradient(
+    110deg,
+    #f472b6 0%,
+    #c052c9 48%,
+    #7626b8 100%
+  ) !important;
+  color: #ffffff !important;
+  border: none !important;
+  font-size: 0.82rem !important;
+  font-weight: 700 !important;
+  text-transform: none !important;
+  box-shadow: 0 5px 18px rgba(192, 82, 201, 0.25) !important;
+  transition: all 0.3s ease !important;
+}
+
+.application-actions .application-accept-button:hover {
+  background: linear-gradient(
+    110deg,
+    #f98ac5 0%,
+    #ce62db 48%,
+    #873bd0 100%
+  ) !important;
+  box-shadow: 0 7px 24px rgba(192, 82, 201, 0.4) !important;
+  transform: translateY(-2px);
+}
+
+/* REJECT BUTTON */
+
+.application-actions .application-reject-button {
+  min-width: 85px !important;
+  padding: 9px 16px !important;
+  border: 1px solid #e4c9e9 !important;
+  border-radius: 8px !important;
+  background: #f6eef9 !important;
+  color: #63267b !important;
+  font-size: 0.82rem !important;
+  font-weight: 700 !important;
+  text-transform: none !important;
+  box-shadow: none !important;
+  transition: all 0.25s ease !important;
+}
+
+.application-actions .application-reject-button:hover {
+  background: #ecddf3 !important;
+  border-color: #c9a6d8 !important;
+  transform: translateY(-1px);
+}
+
+/* TABLET RESPONSIVE */
+
+@media (max-width: 900px) {
+  .academy-applications-main {
+    padding: 35px 22px 45px;
+  }
+
+  .academy-applications-title {
+    font-size: 1.8rem !important;
+  }
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+  .academy-applications-main {
+    padding: 28px 15px 40px;
+  }
+
+  .academy-applications-header {
+    margin-bottom: 22px;
+  }
+
+  .academy-applications-title {
+    font-size: 1.6rem !important;
+  }
+
+  .academy-applications-description {
+    font-size: 0.88rem !important;
+  }
+
+  .academy-applications-table-wrap {
+    border-radius: 9px !important;
+  }
+
+  .application-actions {
+    gap: 6px;
+  }
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+  .academy-applications-table-wrap .MuiTableRow-root,
+  .application-accept-button,
+  .application-reject-button {
+    transition: none !important;
+  }
+}

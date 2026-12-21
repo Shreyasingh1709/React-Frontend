@@ -1,0 +1,185 @@
+/* =========================================
+   ACADEMY SCHEDULES PAGE
+========================================= */
+
+.academy-schedules-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #fdfaff;
+  color: #2d1c36;
+}
+
+/* =========================================
+   MAIN CONTENT
+========================================= */
+
+.academy-schedules-main {
+  width: 100%;
+  max-width: 1250px;
+  margin: 0 auto;
+  padding: 45px 28px 60px;
+  box-sizing: border-box;
+  flex: 1;
+}
+
+.academy-schedules-header {
+  margin-bottom: 30px;
+}
+
+.academy-schedules-title {
+  margin-bottom: 10px !important;
+  color: #3b174d;
+  font-family: Georgia, serif !important;
+  font-size: 2rem !important;
+  font-weight: 700 !important;
+}
+
+.academy-schedules-description {
+  color: #5d4868;
+  font-size: 0.95rem !important;
+  line-height: 1.6 !important;
+}
+
+/* =========================================
+   SCHEDULE TABLE
+========================================= */
+
+.academy-schedules-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  border: 1px solid #e7d7ee;
+  border-radius: 12px !important;
+  background: #ffffff !important;
+  box-shadow: 0 5px 20px rgba(45, 28, 54, 0.06) !important;
+}
+
+.academy-schedules-table-wrap .MuiTable-root {
+  min-width: 900px;
+  border-collapse: collapse;
+}
+
+.academy-schedules-table-wrap .MuiTableHead-root {
+  background: #f6eef9;
+}
+
+.academy-schedules-table-wrap
+  .MuiTableHead-root
+  .MuiTableCell-root {
+  padding: 18px 17px;
+  color: #3b174d;
+  font-size: 0.86rem;
+  font-weight: 700;
+  white-space: nowrap;
+  border-bottom: 1px solid #e7d7ee;
+}
+
+.academy-schedules-table-wrap
+  .MuiTableBody-root
+  .MuiTableCell-root {
+  padding: 19px 17px;
+  color: #2d1c36;
+  font-size: 0.88rem;
+  border-bottom: 1px solid #f0e7f3;
+  vertical-align: middle;
+  white-space: nowrap;
+}
+
+.academy-schedules-table-wrap
+  .MuiTableBody-root
+  .MuiTableRow-root:last-child
+  .MuiTableCell-root {
+  border-bottom: none;
+}
+
+.academy-schedules-table-wrap
+  .MuiTableBody-root
+  .MuiTableRow-root {
+  transition: background-color 0.2s ease;
+}
+
+.academy-schedules-table-wrap
+  .MuiTableBody-root
+  .MuiTableRow-root:hover {
+  background: #fdfaff;
+}
+
+/* =========================================
+   CLASS LEVEL LABELS
+========================================= */
+
+.academy-schedule-level {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 7px 13px;
+  border-radius: 20px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.academy-schedule-level-beginner {
+  background: #e7f5eb;
+  color: #267442;
+}
+
+.academy-schedule-level-intermediate {
+  background: #fff4df;
+  color: #94620d;
+}
+
+.academy-schedule-level-all-levels {
+  background: #eee7f8;
+  color: #63267b;
+}
+
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 900px) {
+  .academy-schedules-main {
+    padding: 35px 22px 45px;
+  }
+
+  .academy-schedules-title {
+    font-size: 1.8rem !important;
+  }
+}
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 600px) {
+  .academy-schedules-main {
+    padding: 28px 15px 40px;
+  }
+
+  .academy-schedules-header {
+    margin-bottom: 22px;
+  }
+
+  .academy-schedules-title {
+    font-size: 1.6rem !important;
+  }
+
+  .academy-schedules-description {
+    font-size: 0.88rem !important;
+  }
+
+  .academy-schedules-table-wrap {
+    border-radius: 9px !important;
+  }
+}
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .academy-schedules-table-wrap .MuiTableRow-root {
+    transition: none !important;
+  }
+}

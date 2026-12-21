@@ -1,0 +1,106 @@
+/* =========================================
+   ACADEMY DETAILS PAGE
+   Uses shared styles from Common.css
+========================================= */
+
+.academy-details-page {
+    width: 100%;
+}
+
+.academy-details-page main {
+    width: 100%;
+    max-width: 1140px;
+    min-height: 55vh;
+    margin: 0 auto;
+    padding: 48px 24px;
+}
+
+/* Academy details card */
+
+.academy-details-card {
+    max-width: 850px;
+    margin: 0 auto;
+    padding: 36px;
+    background: var(--bg-surface);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-sm);
+}
+
+.academy-details-title.MuiTypography-root {
+    margin: 0 0 16px;
+    color: var(--purple-primary);
+    font-family: var(--font-serif);
+    font-size: clamp(1.6rem, 3vw, 2.2rem);
+    font-weight: 700;
+    line-height: 1.3;
+}
+
+.academy-details-description.MuiTypography-root {
+    margin: 0 0 24px;
+    color: var(--text-secondary);
+    font-size: 1rem;
+    line-height: 1.7;
+}
+
+/* Action buttons */
+
+.academy-details-card .page-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 24px;
+}
+
+.academy-details-card .button-link.MuiButton-root {
+    min-height: 42px;
+    padding: 10px 22px;
+    background: var(--purple-primary);
+    border: 1px solid var(--purple-primary);
+    border-radius: var(--radius-md);
+    color: #fff;
+    font-family: var(--font-sans);
+    font-size: 0.95rem;
+    font-weight: 600;
+    text-decoration: none;
+    text-transform: none;
+    box-shadow: none;
+}
+
+.academy-details-card .button-link.MuiButton-root:hover {
+    background: var(--purple-hover);
+    border-color: var(--purple-hover);
+    box-shadow: none;
+}
+
+/* Secondary button */
+
+.academy-details-card .button-link.button-secondary.MuiButton-root {
+    background: transparent;
+    border-color: var(--purple-primary);
+    color: var(--purple-primary);
+}
+
+.academy-details-card .button-link.button-secondary.MuiButton-root:hover {
+    background: var(--bg-tint);
+}
+
+/* Responsive */
+
+@media (max-width: 640px) {
+    .academy-details-page main {
+        padding: 32px 16px;
+    }
+
+    .academy-details-card {
+        padding: 24px 20px;
+    }
+
+    .academy-details-card .page-actions {
+        flex-direction: column;
+    }
+
+    .academy-details-card .button-link.MuiButton-root {
+        width: 100%;
+    }
+}

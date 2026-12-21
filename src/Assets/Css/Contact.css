@@ -1,0 +1,294 @@
+
+/* =========================================
+   CONTACT PAGE
+========================================= */
+
+.contact-page {
+    width: 100%;
+    position: relative;
+    isolation: isolate;
+    padding: 40px 24px 60px;
+
+    background-image:
+        linear-gradient(
+            rgba(35, 20, 48, 0.68),
+            rgba(35, 20, 48, 0.76)
+        ),
+        var(--contact-background);
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.contact-page main {
+    width: 100%;
+    max-width: 1140px;
+    margin: 0 auto;
+}
+
+/* =========================================
+   PAGE HEADING - CENTERED
+========================================= */
+
+.contact-page .page-header {
+    margin-bottom: 32px;
+    text-align: center;
+}
+
+.contact-page .contact-title.MuiTypography-root {
+    margin: 0 0 12px;
+    color: #ffffff;
+    font-family: var(--font-serif);
+    font-size: clamp(2rem, 4vw, 2.65rem);
+    font-weight: 700;
+    line-height: 1.2;
+    text-align: center;
+}
+
+.contact-page .page-lead.MuiTypography-root {
+    max-width: 680px;
+    margin: 0 auto;
+    color: #ffffff;
+    font-size: 1rem;
+    line-height: 1.7;
+    text-align: center;
+}
+
+/* =========================================
+   TWO-COLUMN LAYOUT
+========================================= */
+
+.contact-page .contact-container {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 28px;
+    align-items: stretch;
+}
+
+/* =========================================
+   CONTACT INFORMATION AND FORM CARDS
+========================================= */
+
+.contact-page .card-padded {
+    padding: 28px;
+    background: rgba(255, 255, 255, 0.94);
+    border: 1px solid rgba(255, 255, 255, 0.65);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-md);
+    backdrop-filter: blur(8px);
+    text-align: left;
+}
+
+.contact-page .contact-info,
+.contact-page .contact-form {
+    min-width: 0;
+    text-align: left;
+}
+
+/* =========================================
+   SECTION HEADINGS - LEFT ALIGNED
+========================================= */
+
+.contact-page .contact-info h2.MuiTypography-root,
+.contact-page .contact-form h2.MuiTypography-root {
+    margin: 0 0 14px;
+    color: var(--purple-primary);
+    font-family: var(--font-serif);
+    font-size: 1.55rem;
+    font-weight: 700;
+    line-height: 1.35;
+    text-align: left;
+}
+
+.contact-page .contact-info h3.MuiTypography-root {
+    margin: 24px 0 12px;
+    color: var(--text-primary);
+    font-family: var(--font-serif);
+    font-size: 1.15rem;
+    font-weight: 700;
+    text-align: left;
+}
+
+/* =========================================
+   TEXT
+========================================= */
+
+.contact-page .contact-info p,
+.contact-page .contact-form > p {
+    margin: 0 0 18px;
+    color: var(--text-secondary);
+    font-size: 0.96rem;
+    line-height: 1.7;
+    text-align: left;
+}
+
+.contact-page .contact-info a {
+    color: var(--purple-primary);
+    font-weight: 600;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.contact-page .contact-info a:hover {
+    color: var(--purple-hover);
+}
+
+/* =========================================
+   CONTACT DETAILS LIST
+========================================= */
+
+.contact-page .info-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin: 0 0 22px;
+    padding-left: 20px;
+    color: var(--text-secondary);
+    font-size: 0.94rem;
+    line-height: 1.65;
+    text-align: left;
+}
+
+.contact-page .info-list li {
+    text-align: left;
+}
+
+.contact-page .info-list strong {
+    color: var(--text-primary);
+}
+
+/* =========================================
+   FORM FIELDS
+========================================= */
+
+.contact-page .contact-field {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 7px;
+    margin-bottom: 17px;
+    text-align: left;
+}
+
+.contact-page .contact-field label {
+    display: block;
+    color: var(--text-primary);
+    font-size: 0.92rem;
+    font-weight: 600;
+    text-align: left;
+}
+
+.contact-page .contact-field .MuiInputBase-root {
+    width: 100%;
+    background: #ffffff;
+    border-radius: var(--radius-md);
+    font-family: var(--font-sans);
+    text-align: left;
+}
+
+.contact-page .contact-field .MuiOutlinedInput-notchedOutline {
+    border-color: var(--border-subtle);
+}
+
+.contact-page .contact-field .MuiInputBase-root:hover
+.MuiOutlinedInput-notchedOutline {
+    border-color: var(--purple-primary);
+}
+
+.contact-page .contact-field .MuiInputBase-root.Mui-focused
+.MuiOutlinedInput-notchedOutline {
+    border-color: var(--purple-primary);
+    border-width: 2px;
+}
+
+.contact-page .contact-field .MuiFormHelperText-root {
+    margin-left: 0;
+    font-size: 0.82rem;
+    text-align: left;
+}
+
+/* =========================================
+   SUBMIT BUTTON - CENTERED
+========================================= */
+
+.contact-page .contact-submit.MuiButton-root {
+    display: flex;
+    width: fit-content;
+    min-width: 150px;
+    min-height: 46px;
+    margin: 20px auto 0;
+    padding: 10px 26px;
+
+    background: var(--purple-primary);
+    border-radius: var(--radius-md);
+    color: #ffffff;
+
+    font-family: var(--font-sans);
+    font-size: 0.95rem;
+    font-weight: 600;
+    text-transform: none;
+
+    box-shadow: none;
+}
+
+.contact-page .contact-submit.MuiButton-root:hover {
+    background: var(--purple-hover);
+    box-shadow: none;
+}
+
+/* =========================================
+   SUCCESS MESSAGE
+========================================= */
+
+.contact-page .success-message.MuiTypography-root {
+    margin-top: 20px;
+    padding: 14px;
+    background: #eaf7ed;
+    border: 1px solid #b7dfbf;
+    border-radius: var(--radius-md);
+    color: #246b35;
+    font-size: 0.92rem;
+    line-height: 1.6;
+    text-align: left;
+}
+
+/* =========================================
+   RESPONSIVE LAYOUT
+========================================= */
+
+@media (max-width: 760px) {
+    .contact-page {
+        padding: 32px 18px 44px;
+        background-attachment: scroll;
+    }
+
+    .contact-page .contact-container {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .contact-page .card-padded {
+        padding: 24px;
+    }
+}
+
+@media (max-width: 480px) {
+    .contact-page {
+        padding: 26px 14px 36px;
+    }
+
+    .contact-page .card-padded {
+        padding: 20px;
+    }
+
+    .contact-page .contact-info h2.MuiTypography-root,
+    .contact-page .contact-form h2.MuiTypography-root {
+        font-size: 1.35rem;
+    }
+
+    .contact-page .contact-submit.MuiButton-root {
+        width: 100%;
+    }
+}

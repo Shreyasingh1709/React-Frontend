@@ -1,0 +1,276 @@
+
+/* =========================================
+   ABOUT PAGE
+========================================= */
+
+.about-page main {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+/* HERO SECTION */
+
+.about-page .hero-section {
+    padding: clamp(36px, 5vw, 64px) clamp(16px, 4vw, 48px);
+    background: linear-gradient(180deg, var(--bg-tint) 0%, var(--bg-page) 100%);
+    border-bottom: 1px solid var(--border-subtle);
+    text-align: center;
+}
+
+.about-page .about-hero-title.MuiTypography-root {
+    max-width: 24ch;
+    margin: 0 auto 10px;
+    color: var(--purple-primary);
+    font-family: var(--font-serif);
+    font-size: clamp(1.9rem, 3.8vw, 2.85rem);
+    font-weight: 700;
+    line-height: 1.3;
+    animation: fadeInUp 0.5s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.about-page .hero-subtitle {
+    max-width: 60ch;
+    margin: 0 auto 28px;
+    color: var(--text-muted);
+    font-size: clamp(1rem, 2vw, 1.18rem);
+    font-weight: 500;
+    animation: fadeInUp 0.5s cubic-bezier(0.22, 1, 0.36, 1) 0.08s both;
+}
+
+.about-page .hero-image {
+    max-width: 1120px;
+    margin: 0 auto;
+    overflow: hidden;
+    border-radius: var(--radius-lg);
+    border: 1px solid var(--border-subtle);
+    box-shadow: var(--shadow-lg);
+    animation: fadeInSoft 0.6s cubic-bezier(0.22, 1, 0.36, 1) 0.14s both;
+}
+
+.about-page .hero-image img {
+    display: block;
+    width: 100%;
+    max-height: 540px;
+    object-fit: cover;
+    transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.about-page .hero-image:hover img {
+    transform: scale(1.02);
+}
+
+/* STORY, MISSION, VISION AND SPECIAL SECTIONS */
+
+.about-page .our-story-section,
+.about-page .mission-vision-section,
+.about-page .taalora-special-section {
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: clamp(36px, 5vw, 60px) clamp(16px, 4vw, 32px);
+}
+
+.about-page .our-story-section > h2,
+.about-page .mission-vision-section > h2,
+.about-page .taalora-special-section > h2 {
+    margin: 0 0 22px;
+    color: var(--purple-primary);
+    font-family: var(--font-serif);
+    font-size: clamp(1.35rem, 2.5vw, 1.85rem);
+    font-weight: 700;
+    line-height: 1.3;
+    text-align: center;
+}
+
+/* OUR STORY */
+
+.about-page .story-content {
+    display: grid;
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+    align-items: center;
+    gap: clamp(20px, 4vw, 44px);
+    padding: clamp(20px, 3vw, 32px);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-lg);
+    background-color: var(--bg-surface);
+    box-shadow: var(--shadow-sm);
+    animation: fadeInUp 0.5s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.about-page .story-image {
+    overflow: hidden;
+    border-radius: var(--radius-md);
+}
+
+.about-page .story-image img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    border-radius: var(--radius-md);
+    object-fit: cover;
+    transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.about-page .story-image:hover img {
+    transform: scale(1.03);
+}
+
+.about-page .story-text p {
+    margin: 0 0 14px;
+    color: var(--text-main);
+    font-size: 1.04rem;
+    line-height: 1.7;
+}
+
+.about-page .story-text p:last-child {
+    margin-bottom: 0;
+}
+
+/* MISSION AND VISION */
+
+.about-page .mission-vision-section {
+    max-width: none;
+    background-color: var(--bg-tint);
+    border-top: 1px solid var(--border-subtle);
+    border-bottom: 1px solid var(--border-subtle);
+}
+
+.about-page .mission-vision-cards,
+.about-page .special-cards-row {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    max-width: 1140px;
+    margin: 0 auto;
+}
+
+.about-page .special-cards-row-one {
+    margin-bottom: 20px;
+}
+
+.about-page .mission-card,
+.about-page .vision-card,
+.about-page .special-card {
+    padding: clamp(22px, 3vw, 30px);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-md);
+    background-color: var(--bg-surface);
+    box-shadow: var(--shadow-sm);
+    text-align: left;
+    animation: fadeInUp 0.5s cubic-bezier(0.22, 1, 0.36, 1) both;
+    transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.22s ease;
+}
+
+.about-page .mission-card:hover,
+.about-page .vision-card:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--shadow-md);
+}
+
+.about-page .mission-card {
+    border-top: 4px solid var(--purple-primary);
+}
+
+.about-page .vision-card {
+    border-top: 4px solid var(--purple-accent);
+}
+
+.about-page .special-card {
+    background-color: var(--bg-surface);
+    border-left: 4px solid var(--purple-primary);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.about-page .special-card:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
+}
+
+/* CARD HEADINGS */
+
+.about-page .mission-card h3,
+.about-page .vision-card h3,
+.about-page .special-card h3 {
+    margin: 0 0 8px;
+    color: var(--purple-primary);
+    font-family: var(--font-serif);
+    font-size: 1.15rem;
+    font-weight: 700;
+    line-height: 1.4;
+}
+
+/* CARD TEXT */
+
+.about-page .mission-card p,
+.about-page .vision-card p,
+.about-page .special-card p {
+    margin: 0;
+    color: var(--text-muted);
+    font-size: 0.98rem;
+    line-height: 1.6;
+}
+
+/* CLOSING SECTION */
+
+.about-page .closing-section {
+    margin: 60px 0 0;
+    padding: clamp(40px, 5vw, 64px) clamp(16px, 4vw, 32px);
+    background: linear-gradient(135deg, var(--bg-plum) 0%, #52206a 100%);
+    color: #ffffff;
+    text-align: center;
+    border-radius: 16px;
+}
+
+.about-page .closing-section h2 {
+    margin: 0 0 10px;
+    color: #ffffff;
+    font-family: var(--font-serif);
+    font-size: clamp(1.45rem, 2.8vw, 2rem);
+    font-weight: 700;
+    line-height: 1.3;
+}
+
+.about-page .closing-section p {
+    max-width: 58ch;
+    margin: 0 auto 20px;
+    color: #eedcf6;
+    font-size: 1.04rem;
+}
+
+/* GET STARTED BUTTON */
+
+.about-page .closing-section .button-link.MuiButton-root {
+    display: inline-block;
+    padding: 12px 26px;
+    border-radius: 8px;
+    background-color: #ffffff;
+    color: var(--purple-primary);
+    font-weight: 600;
+    text-decoration: none;
+    text-transform: none;
+    box-shadow: none;
+    transition: background-color 0.18s ease, box-shadow 0.18s ease;
+}
+
+.about-page .closing-section .button-link.MuiButton-root:hover,
+.about-page .closing-section .button-link.MuiButton-root:focus-visible {
+    background-color: var(--bg-tint-strong);
+    color: var(--purple-hover);
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 760px) {
+    .about-page .story-content,
+    .about-page .mission-vision-cards,
+    .about-page .special-cards-row {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+    .about-page .closing-section {
+        margin-top: 35px;
+        border-radius: 0;
+    }
+}

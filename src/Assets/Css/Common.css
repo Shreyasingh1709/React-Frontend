@@ -1,0 +1,414 @@
+
+/* =========================================
+   TAALORA - GLOBAL DESIGN VARIABLES
+========================================= */
+
+:root {
+    --bg-page: #fdfaff;
+    --bg-surface: #ffffff;
+    --bg-tint: #f6eef9;
+    --bg-tint-strong: #ecddf3;
+
+    --bg-plum: #3b174d;
+    --bg-plum-deep: #280e36;
+
+    --purple-primary: #63267b;
+    --purple-hover: #49195c;
+    --purple-accent: #8f47ad;
+
+    --text-main: #2d1c36;
+    --text-muted: #5d4868;
+
+    --border-subtle: #e7d7ee;
+    --border-input: #ccb7d6;
+
+    --shadow-sm: 0 2px 10px rgba(45, 28, 54, 0.05);
+    --shadow-md: 0 10px 28px rgba(45, 28, 54, 0.08);
+    --shadow-lg: 0 18px 42px rgba(59, 23, 77, 0.14);
+
+    --font-sans: "Segoe UI", system-ui, -apple-system, Roboto, Helvetica, Arial, sans-serif;
+    --font-serif: Georgia, "Palatino Linotype", "Book Antiqua", Palatino, serif;
+
+    --radius-sm: 6px;
+    --radius-md: 12px;
+    --radius-lg: 18px;
+}
+
+/* =========================================
+   GLOBAL RESET
+========================================= */
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* =========================================
+   REDUCED MOTION ACCESSIBILITY
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+}
+
+/* =========================================
+   GLOBAL ANIMATIONS
+========================================= */
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(14px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeInSoft {
+    from {
+        opacity: 0;
+        transform: scale(0.985);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+@keyframes dropdownReveal {
+    from {
+        opacity: 0;
+        transform: translateY(-6px) scale(0.98);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+@keyframes accordionReveal {
+    from {
+        opacity: 0;
+        transform: translateY(-4px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes subtlePulseAura {
+    0%,
+    100% {
+        box-shadow:
+            0 8px 20px rgba(40, 14, 54, 0.28),
+            0 0 0 0 rgba(99, 38, 123, 0.35);
+    }
+
+    50% {
+        box-shadow:
+            0 10px 24px rgba(40, 14, 54, 0.32),
+            0 0 0 8px rgba(99, 38, 123, 0);
+    }
+}
+
+/* =========================================
+   GLOBAL BODY AND TYPOGRAPHY
+========================================= */
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    margin: 0;
+
+    background-color: var(--bg-page);
+    color: var(--text-main);
+
+    font-family: var(--font-sans);
+    font-size: 15px;
+    line-height: 1.65;
+
+    -webkit-font-smoothing: antialiased;
+}
+
+main {
+    flex: 1 0 auto;
+    width: 100%;
+}
+
+/* Headings */
+
+h1,
+h2,
+h3 {
+    margin-top: 0;
+    color: var(--purple-primary);
+    font-family: var(--font-serif);
+    font-weight: 700;
+    letter-spacing: -0.01em;
+    line-height: 1.3;
+}
+
+h1 {
+    font-size: clamp(1.65rem, 2.8vw, 2.2rem);
+    margin-bottom: 0.6rem;
+}
+
+h2 {
+    font-size: clamp(1.3rem, 2.1vw, 1.65rem);
+    margin-bottom: 0.7rem;
+}
+
+h3 {
+    font-size: clamp(1.05rem, 1.6vw, 1.2rem);
+    margin-bottom: 0.5rem;
+}
+
+/* =========================================
+   GLOBAL PARAGRAPH ALIGNMENT
+========================================= */
+
+p {
+    display: block;
+    width: 100%;
+    max-width: 650px;
+    margin: 0 auto 1rem auto !important;
+
+    color: var(--text-muted);
+    font-size: 16px;
+    line-height: 1.7;
+
+    text-align: center !important;
+}
+
+/* =========================================
+   GLOBAL IMAGES AND LINKS
+========================================= */
+
+img,
+video {
+    max-width: 100%;
+    height: auto;
+}
+
+a {
+    color: var(--purple-primary);
+    text-underline-offset: 3px;
+}
+
+a:hover {
+    color: var(--purple-hover);
+}
+
+/* =========================================
+   KEYBOARD ACCESSIBILITY
+========================================= */
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+summary:focus-visible {
+    outline: 2px solid var(--purple-primary);
+    outline-offset: 2px;
+}
+
+/* =====================================
+   TAALORA - COMMON FOOTER DESIGN
+===================================== */
+
+.taalora-footer {
+    background: #21102d;
+    margin-top: 20px;
+    color: #ffffff;
+    width: 100%;
+    font-family: inherit;
+}
+
+.taalora-footer .footer-container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 50px 30px 40px;
+
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr;
+    gap: 50px;
+}
+
+/* Footer Brand */
+
+.taalora-footer .footer-brand h2 {
+    color: #ffffff;
+    font-size: 24px;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.taalora-footer .footer-brand p {
+    color: #e5d7ee;
+    font-size: 14px;
+    line-height: 1.8;
+    max-width: 330px;
+}
+
+/* Footer Columns */
+
+.taalora-footer .footer-column h3 {
+    color: #ffffff;
+    font-size: 16px;
+    margin-bottom: 18px;
+}
+
+.taalora-footer .footer-column ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.taalora-footer .footer-column ul li {
+    margin-bottom: 12px;
+}
+
+.taalora-footer .footer-column ul li a {
+    color: #e5d7ee;
+    text-decoration: none;
+    font-size: 14px;
+
+    transition:
+        color 0.3s ease,
+        padding-left 0.3s ease;
+}
+
+.taalora-footer .footer-column ul li a:hover {
+    color: #ffffff;
+    text-decoration: underline;
+    padding-left: 5px;
+}
+
+/* Footer Bottom */
+
+.taalora-footer .footer-bottom {
+    border-top: 1px solid #624674;
+    padding: 20px;
+    text-align: center;
+}
+
+.taalora-footer .footer-bottom p {
+    color: #e5d7ee;
+    font-size: 13px;
+    margin: 0;
+}
+
+/* =========================================
+   RESPONSIVE FOOTER
+========================================= */
+
+@media (max-width: 768px) {
+
+    .taalora-footer .footer-container {
+        grid-template-columns: 1fr 1fr;
+        gap: 30px;
+        padding: 40px 25px;
+    }
+
+    .taalora-footer .footer-brand {
+        grid-column: 1 / -1;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .taalora-footer .footer-container {
+        grid-template-columns: 1fr;
+        gap: 25px;
+        padding: 35px 22px;
+    }
+
+    .taalora-footer .footer-brand {
+        grid-column: auto;
+    }
+
+    .taalora-footer .footer-brand h2 {
+        font-size: 24px;
+    }
+}
+/* =========================================
+   TAALORA - GLOBAL PINK TO PURPLE BUTTONS
+========================================= */
+
+:root {
+    --taalora-gradient: linear-gradient(
+        110deg,
+        #f472b6 0%,
+        #c052c9 48%,
+        #7626b8 100%
+    );
+
+    --taalora-gradient-hover: linear-gradient(
+        110deg,
+        #f98ac5 0%,
+        #ce62db 48%,
+        #873bd0 100%
+    );
+
+    --taalora-glow: 0 5px 18px rgba(192, 82, 201, 0.28);
+    --taalora-glow-hover: 0 7px 24px rgba(192, 82, 201, 0.42);
+}
+
+/* Material UI contained buttons */
+
+.MuiButton-contained {
+    background: var(--taalora-gradient) !important;
+    color: #ffffff !important;
+    border: none !important;
+    border-radius: 9px !important;
+    font-weight: 700 !important;
+    text-transform: none !important;
+    box-shadow: var(--taalora-glow) !important;
+    transition: all 0.3s ease !important;
+}
+
+.MuiButton-contained:hover {
+    background: var(--taalora-gradient-hover) !important;
+    box-shadow: var(--taalora-glow-hover) !important;
+    transform: translateY(-2px);
+}
+
+.MuiButton-contained:active {
+    transform: translateY(0);
+    box-shadow: 0 2px 9px rgba(192, 82, 201, 0.25) !important;
+}
+
+.MuiButton-contained:focus-visible {
+    outline: 3px solid rgba(192, 82, 201, 0.35);
+    outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .MuiButton-contained {
+        transition: none !important;
+    }
+}

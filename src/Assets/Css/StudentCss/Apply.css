@@ -1,0 +1,193 @@
+
+/* =========================================
+   TAALORA - APPLY TO ACADEMY PAGE
+========================================= */
+
+.apply-page {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background: #fdfaff;
+}
+
+.apply-page .apply-main {
+    flex: 1;
+    width: 100%;
+    max-width: 850px;
+    margin: 0 auto;
+    padding: 40px 28px;
+    box-sizing: border-box;
+}
+
+/* Page Header */
+
+.apply-page .page-header {
+    margin-bottom: 30px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #e7d7ee;
+}
+
+.apply-page .page-header h1 {
+    margin: 0 0 10px;
+    color: #3b174d;
+    font-family: Georgia, serif;
+    font-size: 2.3rem;
+    font-weight: 700;
+}
+
+.apply-page .page-lead {
+    margin: 0;
+    color: #5d4868;
+    line-height: 1.7;
+}
+
+/* Application Form */
+
+.apply-page .apply-form {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+    padding: 30px;
+    background: #ffffff;
+    border: 1px solid #e7d7ee;
+    border-radius: 14px;
+    box-shadow: 0 4px 18px rgba(59, 23, 77, 0.07);
+}
+
+/* MUI Input Fields */
+
+.apply-page .apply-form .MuiFormControl-root {
+    width: 100%;
+}
+
+.apply-page .apply-form .MuiInputLabel-root {
+    color: #5d4868;
+}
+
+.apply-page .apply-form .MuiInputLabel-root.Mui-focused {
+    color: #63267b;
+}
+
+.apply-page .apply-form .MuiOutlinedInput-root {
+    color: #2d1c36;
+    background: #ffffff;
+    border-radius: 8px;
+}
+
+.apply-page .apply-form .MuiOutlinedInput-notchedOutline {
+    border-color: #ccb7d6;
+}
+
+.apply-page .apply-form .MuiOutlinedInput-root:hover
+.MuiOutlinedInput-notchedOutline {
+    border-color: #8f47ad;
+}
+
+.apply-page .apply-form .MuiOutlinedInput-root.Mui-focused
+.MuiOutlinedInput-notchedOutline {
+    border-color: #63267b;
+    border-width: 2px;
+}
+
+.apply-page .apply-form .MuiFormHelperText-root {
+    margin-left: 2px;
+    font-size: 0.8rem;
+}
+
+/* Form Action Buttons */
+
+.apply-page .form-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 14px;
+    margin-top: 5px;
+}
+
+.apply-page .form-actions .MuiButton-root {
+    min-height: 44px;
+    padding: 10px 20px;
+    color: #ffffff;
+    background: #63267b;
+    border-radius: 7px;
+    font-size: 0.92rem;
+    font-weight: 600;
+    text-transform: none;
+    box-shadow: none;
+    transition: background 0.25s ease;
+}
+
+.apply-page .form-actions .MuiButton-root:hover {
+    background: #49195c;
+    box-shadow: none;
+}
+
+/* Secondary Button */
+
+.apply-page .form-actions .button-link {
+    display: inline-block;
+    padding: 11px 18px;
+    color: #63267b;
+    background: #f6eef9;
+    border: 1px solid #d9c2e3;
+    border-radius: 7px;
+    font-size: 0.92rem;
+    font-weight: 600;
+    text-align: center;
+    text-decoration: none;
+    transition: all 0.25s ease;
+}
+
+.apply-page .form-actions .button-link:hover {
+    color: #ffffff;
+    background: #49195c;
+    border-color: #49195c;
+}
+
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 768px) {
+    .apply-page .apply-main {
+        padding: 32px 20px;
+    }
+
+    .apply-page .page-header h1 {
+        font-size: 2rem;
+    }
+
+    .apply-page .apply-form {
+        padding: 25px;
+    }
+}
+
+@media (max-width: 600px) {
+    .apply-page .apply-main {
+        padding: 26px 16px;
+    }
+
+    .apply-page .page-header h1 {
+        font-size: 1.8rem;
+    }
+
+    .apply-page .page-lead {
+        font-size: 0.92rem;
+    }
+
+    .apply-page .apply-form {
+        gap: 19px;
+        padding: 20px 16px;
+    }
+
+    .apply-page .form-actions {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .apply-page .form-actions .MuiButton-root,
+    .apply-page .form-actions .button-link {
+        width: 100%;
+        box-sizing: border-box;
+    }
+}
