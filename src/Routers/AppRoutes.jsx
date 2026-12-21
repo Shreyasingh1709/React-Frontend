@@ -17,7 +17,7 @@ import StudentRegister from "../Pages/Student/register";
 import AcademyRegister from "../Pages/Academy/register";
 import Dashboard from "../Pages/Student/Dashboard";
 import Academy from "../Pages/Student/Academy";
-import AcademyDetail from "../Pages/Student/AcademyDetails";
+import NrityaKalaDetail from "../Pages/Student/NrityaKalaDetails";
 import Applications from "../Pages/Student/Application";
 import Apply from "../Pages/Student/Apply";
 import Appointments from "../Pages/Student/Appointments";
@@ -33,6 +33,10 @@ import AcademyPayments from "../Pages/Academy/Payment";
 import AcademySchedules from "../Pages/Academy/Schedules";
 import AcademyStudents from "../Pages/Academy/Students";
 import AcademyDanceStyles from "../Pages/Academy/DanceStyles";
+import RhythmRootsDetail from "../Pages/Student/RhythmRootsDetail";
+import LasyaCentreDetail from "../Pages/Student/LasyaCentreDetail";
+import StudentEvents from "../Pages/Student/StudentEvents";
+import EventRegistration from "../Pages/Student/EventRegistration";
 function AppRoutes() {
     return (
         <Routes>
@@ -54,7 +58,9 @@ function AppRoutes() {
             <Route path="/academy/register" element ={<AcademyRegister />} />
             <Route path = "/student/dashboard" element = {<Dashboard />} />
             <Route path ="/student/academies" element = {<Academy /> } />
-           <Route path="/student/academy-details" element={<AcademyDetail />}/>
+           <Route path = "/student/nritya-kala-details" element = {<NrityaKalaDetail />} />
+           <Route path = "/student/rhythm-roots-details" element = {<RhythmRootsDetail />} />
+           <Route path = "/student/lasya-centre-details" element = {<LasyaCentreDetail />} />
            <Route path = "/student/applications" element = {<Applications />} />
             <Route path = "/student/apply" element = {<Apply />} />
             <Route path = "/student/appointments" element = {<Appointments />} />
@@ -62,6 +68,8 @@ function AppRoutes() {
             <Route path="student/edit-profile" element = {<EditProfile />} />
             <Route path = "/student/payment" element = {<Payments />} />
             <Route path = "/student/profile" element = {<StudentProfile />} />
+            <Route path = "/student/events" element = {<StudentEvents />} />
+            <Route path ="/student/event-registration" element ={<EventRegistration />} />
             <Route path = "academy/dashboard" element = {<AcademyDashboard />} />
             <Route path = "/academy/applications" element = {<AcademyApplications />} />
             <Route path = "/academy/appointments" element={<AcademyAppointments />} />

@@ -15,10 +15,17 @@
   background: #ffffff;
   border-bottom: 1px solid #e7d7ee;
   box-shadow: 0 3px 12px rgba(45, 28, 54, 0.06);
-  position: relative;
-  z-index: 100;
-}
 
+  /* FIXED NAVBAR */
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+}
+body {
+  padding-top: 80px;
+}
 .student-navbar-logo {
   display: flex;
   align-items: center;

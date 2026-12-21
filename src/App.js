@@ -2,6 +2,7 @@
 import './App.css';
 import { BrowserRouter } from 'react-router-dom';
 import AppRoutes from './Routers/AppRoutes';
+import ScrollToTop from './Components/ScrollToTop';
 import "./Assets/Css/Common.css";
 import "./Assets/Css/Home.css";
 import "./Assets/Css/FAQ.css";
@@ -29,6 +30,8 @@ import "./Assets/Css/StudentCss/DanceStyles.css";
 import "./Assets/Css/StudentCss/EditProfile.css";
 import "./Assets/Css/StudentCss/Payment.css";
 import "./Assets/Css/StudentCss/Profile.css";
+import "./Assets/Css/StudentCss/StudentEvents.css";
+import "./Assets/Css/StudentCss/EventRegistration.css";
 import "./Assets/Css/AcademyCss/Dashboard.css";
 import "./Assets/Css/AcademyCss/Applications.css";
 import "./Assets/Css/AcademyCss/Appointments.css";
@@ -40,6 +43,7 @@ import "./Assets/Css/AcademyCss/DanceStyles.css";
 function App() {
   return (
     <BrowserRouter>
+      <ScrollToTop />
       <div className="App">
         <AppRoutes /> 
       </div>

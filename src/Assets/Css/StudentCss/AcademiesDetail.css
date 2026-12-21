@@ -1,137 +1,228 @@
+
 /* =========================================
-   ACADEMY DETAILS PAGE
+   INDIVIDUAL ACADEMY DETAIL PAGE
 ========================================= */
 
-.academy-page .academy-card {
-    display: flex;
-    flex-direction: column;
-    min-width: 0;
-    overflow: hidden;
+/* Main Detail Layout */
+
+.academy-page .academy-detail-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 35px;
+    align-items: center;
+    margin: 30px 0;
+    padding: 28px;
     background: #ffffff;
     border: 1px solid #e7d7ee;
-    border-radius: 14px;
-    box-shadow: 0 4px 15px rgba(59, 23, 77, 0.08);
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border-radius: 16px;
+    box-shadow: 0 4px 18px rgba(59, 23, 77, 0.08);
 }
 
-.academy-page .academy-card:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 10px 25px rgba(99, 38, 123, 0.15);
+/* Academy Image */
+
+.academy-page .academy-detail-image-wrapper {
+    width: 100%;
+    overflow: hidden;
+    border-radius: 12px;
 }
 
-.academy-page .academy-card > img {
+.academy-page .academy-detail-image {
     display: block;
     width: 100%;
-    height: 240px;
+    height: 380px;
     object-fit: cover;
+    border-radius: 12px;
 }
 
-.academy-page .academy-card .card-body {
-    display: flex;
-    flex: 1;
-    flex-direction: column;
-    padding: 22px;
-}
+/* Academy Introduction */
 
-.academy-page .academy-card .card-body h2 {
-    margin: 0 0 10px;
+.academy-page .academy-detail-content h2 {
+    margin: 0 0 15px;
     color: #63267b;
     font-family: Georgia, serif;
-    font-size: 1.4rem;
-    line-height: 1.4;
+    font-size: 1.7rem;
 }
 
-.academy-page .academy-card .card-body p {
-    margin: 0 0 13px;
+.academy-page .academy-detail-content p {
+    margin-bottom: 15px;
     color: #5d4868;
-    font-size: 0.94rem;
-    line-height: 1.65;
+    font-size: 0.96rem;
+    line-height: 1.8;
 }
 
-.academy-page .academy-card .card-body .card-meta {
-    color: #8f47ad;
-    font-weight: 600;
-}
-
-.academy-page .academy-card .card-body strong {
+.academy-page .academy-detail-content strong {
     color: #3b174d;
 }
 
-/* Academy Action Buttons */
+/* Information Sections */
 
-.academy-page .academy-card .page-actions {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 10px;
-    margin-top: auto;
-    padding-top: 15px;
+.academy-page .academy-info-section {
+    margin: 30px 0;
+    padding: 28px;
+    background: #ffffff;
+    border: 1px solid #e7d7ee;
+    border-radius: 14px;
+    box-shadow: 0 4px 15px rgba(59, 23, 77, 0.06);
 }
 
-.academy-page .academy-card .button-link {
+.academy-page .academy-info-section > h2 {
+    margin: 0 0 22px;
+    padding-bottom: 12px;
+    color: #63267b;
+    font-family: Georgia, serif;
+    font-size: 1.55rem;
+    border-bottom: 2px solid #eadcf0;
+}
+
+.academy-page .academy-info-section h3 {
+    margin: 0 0 12px;
+    color: #63267b;
+    font-size: 1.15rem;
+}
+
+.academy-page .academy-info-section p,
+.academy-page .academy-info-section li {
+    color: #5d4868;
+    font-size: 0.96rem;
+    line-height: 1.8;
+}
+
+.academy-page .academy-info-section ul {
+    padding-left: 24px;
+}
+
+.academy-page .academy-info-section li {
+    margin-bottom: 9px;
+}
+
+/* Information Cards */
+
+.academy-page .academy-info-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.academy-page .academy-info-card {
+    padding: 22px;
+    background: #faf6fc;
+    border: 1px solid #e7d7ee;
+    border-radius: 12px;
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.academy-page .academy-info-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 7px 18px rgba(59, 23, 77, 0.10);
+}
+
+.academy-page .academy-info-card p {
+    margin-bottom: 8px;
+}
+
+/* Detail Page Action Buttons */
+
+.academy-page .academies-main > .page-actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 14px;
+    margin: 35px 0;
+}
+
+.academy-page .academies-main > .page-actions .button-link {
     display: inline-block;
-    padding: 11px 16px;
+    padding: 12px 22px;
     color: #ffffff;
     background: #63267b;
-    border-radius: 7px;
-    font-size: 0.9rem;
+    border: 1px solid #63267b;
+    border-radius: 8px;
+    font-size: 0.95rem;
     font-weight: 600;
     text-align: center;
     text-decoration: none;
-    transition: background 0.25s ease;
+    transition: all 0.25s ease;
 }
 
-.academy-page .academy-card .button-link:hover {
-    color: #ffffff;
-    background: #49195c;
-}
-
-/* Secondary Button */
-
-.academy-page .academy-card .button-link.button-secondary,
-.academy-page .academy-back-action .button-link.button-secondary {
-    color: #63267b;
-    background: #f6eef9;
-    border: 1px solid #d9c2e3;
-}
-
-.academy-page .academy-card .button-link.button-secondary:hover,
-.academy-page .academy-back-action .button-link.button-secondary:hover {
+.academy-page .academies-main > .page-actions .button-link:hover {
     color: #ffffff;
     background: #49195c;
     border-color: #49195c;
 }
 
-/* Back to Academies */
+.academy-page .academies-main > .page-actions .button-link.button-secondary {
+    color: #63267b;
+    background: #f6eef9;
+    border-color: #d9c2e3;
+}
 
-.academy-page .academy-back-action {
-    margin-top: 30px;
-    padding-top: 10px;
+.academy-page .academies-main > .page-actions .button-link.button-secondary:hover {
+    color: #ffffff;
+    background: #49195c;
+    border-color: #49195c;
 }
 
 /* Responsive Design */
 
 @media (max-width: 900px) {
-    .academy-page .academy-card > img {
-        height: 220px;
+    .academy-page .academy-detail-container {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+
+    .academy-page .academy-detail-image {
+        height: 320px;
     }
 }
 
 @media (max-width: 600px) {
-    .academy-page .academy-card > img {
-        height: 210px;
-    }
-
-    .academy-page .academy-card .card-body {
+    .academy-page .academy-detail-container,
+    .academy-page .academy-info-section {
         padding: 18px;
     }
 
-    .academy-page .academy-card .page-actions {
+    .academy-page .academy-detail-image {
+        height: 230px;
+    }
+
+    .academy-page .academy-detail-content h2 {
+        font-size: 1.4rem;
+    }
+
+    .academy-page .academy-info-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .academy-page .academies-main > .page-actions {
         flex-direction: column;
     }
 
-    .academy-page .academy-card .button-link {
-        display: block;
+    .academy-page .academies-main > .page-actions .button-link {
         width: 100%;
         box-sizing: border-box;
     }
+}
+
+/* Side-by-side Classes and Facilities Cards */
+
+.academy-page .academy-info-card h2 {
+    margin: 0 0 18px;
+    padding-bottom: 12px;
+    color: #63267b;
+    font-family: Georgia, serif;
+    font-size: 1.35rem;
+    border-bottom: 2px solid #eadcf0;
+}
+
+.academy-page .academy-info-card ul {
+    padding-left: 22px;
+    margin: 0;
+}
+
+.academy-page .academy-info-card li {
+    margin-bottom: 10px;
+    color: #5d4868;
+    font-size: 0.95rem;
+    line-height: 1.7;
 }

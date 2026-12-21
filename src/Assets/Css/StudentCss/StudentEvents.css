@@ -1,0 +1,173 @@
+
+/* =========================================
+   STUDENT EVENTS PAGE
+========================================= */
+
+.student-events-page {
+  min-height: 80vh;
+  background: #faf7fc;
+  padding: 45px 6% 70px;
+  font-family: inherit;
+}
+
+/* PAGE HEADER */
+
+.events-header {
+  text-align: center;
+  max-width: 750px;
+  margin: 0 auto 55px;
+}
+
+.events-subtitle {
+  color: #a044bd;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.events-header h1 {
+  font-size: 38px;
+  color: #3b174d;
+  margin: 12px 0;
+  font-weight: 800;
+}
+
+.events-header p,
+.events-section-heading p {
+  color: #74677b;
+  line-height: 1.7;
+}
+
+/* SECTION HEADING */
+
+.events-section-heading {
+  margin-bottom: 25px;
+}
+
+.events-section-heading h2 {
+  color: #3b174d;
+  font-size: 27px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+/* EVENTS GRID */
+
+.events-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 25px;
+}
+
+/* EVENT CARD */
+
+.student-event-card {
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 28px;
+  border: 1px solid #eadcf0;
+  box-shadow: 0 5px 18px rgba(59, 23, 77, 0.06);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.student-event-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(118, 38, 184, 0.12);
+}
+
+/* EVENT CATEGORY */
+
+.event-category {
+  display: inline-block;
+  background: #f3e5fa;
+  color: #7626b8;
+  padding: 7px 14px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+/* EVENT TITLE */
+
+.student-event-card h3 {
+  color: #3b174d;
+  font-size: 21px;
+  font-weight: 700;
+  margin: 18px 0 12px;
+}
+
+/* EVENT DESCRIPTION */
+
+.event-description {
+  color: #74677b;
+  line-height: 1.7;
+  min-height: 55px;
+}
+
+/* EVENT DETAILS */
+
+.event-details {
+  border-top: 1px solid #eee3f2;
+  margin-top: 20px;
+  padding-top: 15px;
+}
+
+.event-details p {
+  color: #594b61;
+  font-size: 14px;
+  margin: 10px 0;
+}
+
+.event-details strong {
+  color: #3b174d;
+}
+
+/* REGISTER BUTTON */
+
+.event-register-btn {
+  width: 100%;
+  border: none;
+  border-radius: 9px;
+  background: var(--taalora-gradient, linear-gradient(110deg, #f472b6, #c052c9, #7626b8));
+  color: #ffffff;
+  padding: 13px;
+  margin-top: 18px;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(118, 38, 184, 0.18);
+  transition: all 0.3s ease;
+}
+
+.event-register-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 7px 18px rgba(118, 38, 184, 0.25);
+}
+
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 768px) {
+  .events-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .events-header h1 {
+    font-size: 30px;
+  }
+
+  .student-events-page {
+    padding: 35px 5% 50px;
+  }
+}
+
+@media (max-width: 480px) {
+  .student-event-card {
+    padding: 22px;
+  }
+
+  .events-section-heading h2 {
+    font-size: 23px;
+  }
+}

@@ -23,7 +23,7 @@ const academies = [
       "Learn Indian classical dance in small, supportive classes led by experienced instructors.",
     image: "/assets/Academy/Kathak.jpg",
     alt: "Students learning classical dance at Nritya Kala Academy",
-    detailsLink: "/student/academy-details#nritya-kala",
+    detailsLink: "/student/nritya-kala-details",
   },
   {
     id: "rhythm-roots",
@@ -34,7 +34,7 @@ const academies = [
       "Build confidence and musicality through energetic classes for beginners and experienced dancers.",
     image: "/assets/Academy/group practicing contemporary dance.jpg",
     alt: "A group practicing contemporary dance at Rhythm Roots Dance Studio",
-    detailsLink: "/student/academy-details#rhythm-roots",
+    detailsLink: "/student/rhythm-roots-details",
   },
   {
     id: "lasya-centre",
@@ -45,7 +45,7 @@ const academies = [
       "Study expressive classical dance, technique, rhythm, and stage presentation.",
     image: "/assets/Academy/Claasical dance.png",
     alt: "Classical dance practice at Lasya Dance Centre",
-    detailsLink: "/student/academy-details#lasya-centre",
+    detailsLink: "/student/lasya-centre-details" ,
   },
 ];
 

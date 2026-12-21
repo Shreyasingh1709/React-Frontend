@@ -14,14 +14,15 @@ function StudentNavbar() {
   };
 
   const studentLinks = [
-    { label: "Dashboard", path: "/student/dashboard" },
-    { label: "Browse Academies", path: "/student/academies" },
-    { label: "Dance Styles", path: "/student/dance-styles" },
-    { label: "Applications", path: "/student/applications" },
-    { label: "Appointments", path: "/student/appointments" },
-    { label: "Payments", path: "/student/payment" },
-    { label: "Profile", path: "/student/profile" },
-  ];
+  { label: "Dashboard", path: "/student/dashboard" },
+  { label: "Browse Academies", path: "/student/academies" },
+  { label: "Dance Styles", path: "/student/dance-styles" },
+  { label: "Applications", path: "/student/applications" },
+  { label: "Appointments", path: "/student/appointments" },
+  { label: "Events", path: "/student/events" }, // NEW
+  { label: "Payments", path: "/student/payment" },
+  { label: "Profile", path: "/student/profile" },
+];
 
   // DESKTOP ACTIVE LINK STYLE
   const getNavLinkClass = (path) => {
