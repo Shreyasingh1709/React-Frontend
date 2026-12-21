@@ -1,14 +1,12 @@
 
 import React, { useState } from "react";
-import { Link, useLocation, useNavigate } from "react-router-dom";
+import { Link, useLocation } from "react-router-dom";
 import StudentNavbar from "../../Components/StudentNavbar";
 import StudentFooter from "../../Components/StudentFooter";
 import "../../Assets/Css/StudentCss/EventRegistration.css";
 
 const EventRegistration = () => {
   const location = useLocation();
-  const navigate = useNavigate();
-
   const selectedEvent = location.state?.event || {};
 
   const [formData, setFormData] = useState({
@@ -141,7 +139,6 @@ const EventRegistration = () => {
 
               <form onSubmit={handleSubmit}>
                 <div className="registration-form-grid">
-
                   <div className="form-group">
                     <label htmlFor="studentName">Student Name *</label>
                     <input
@@ -232,7 +229,6 @@ const EventRegistration = () => {
                       onChange={handleChange}
                     />
                   </div>
-
                 </div>
 
                 <button type="submit" className="registration-submit-btn">
