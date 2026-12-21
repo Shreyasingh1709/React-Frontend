@@ -1,0 +1,76 @@
+import React from "react";
+import { Route, Routes } from "react-router-dom";
+import Homepage from "../Pages/Homepage";
+import Aboutpage from "../Pages/Aboutpage";
+import FAQ from "../Pages/FAQ";
+import PrivacyPolicy from "../Pages/PrivacyPolicy";
+import QuickEnquiry from "../Pages/QuickEnquiry";
+import TermsAndConditions from "../Pages/TermsAndCondition";
+import Academies from "../Pages/Academies";
+import AcademyDetails from "../Pages/AcademiesDetail";
+import Contact from "../Pages/Contact";
+import DanceStyles from "../Pages/DanceStyle";
+import Events from "../Pages/Events";
+import Login from "../Pages/Login";
+import ForgotPassword from "../Pages/ForgetPassword";
+import StudentRegister from "../Pages/Student/register";
+import AcademyRegister from "../Pages/Academy/register";
+import Dashboard from "../Pages/Student/Dashboard";
+import Academy from "../Pages/Student/Academy";
+import AcademyDetail from "../Pages/Student/AcademyDetails";
+import Applications from "../Pages/Student/Application";
+import Apply from "../Pages/Student/Apply";
+import Appointments from "../Pages/Student/Appointments";
+import DanceStyle from "../Pages/Student/DanceStyles";
+import EditProfile from "../Pages/Student/EditProfile";
+import Payments from "../Pages/Student/Payment";
+import StudentProfile from "../Pages/Student/Profile";
+import AcademyDashboard from "../Pages/Academy/Dashboard";
+import AcademyApplications from "../Pages/Academy/Applications";
+import AcademyAppointments from "../Pages/Academy/Appointments";
+import AcademyAttendance from "../Pages/Academy/Attendance";
+import AcademyPayments from "../Pages/Academy/Payment";
+import AcademySchedules from "../Pages/Academy/Schedules";
+import AcademyStudents from "../Pages/Academy/Students";
+import AcademyDanceStyles from "../Pages/Academy/DanceStyles";
+function AppRoutes() {
+    return (
+        <Routes>
+            <Route path="/" element = {<Homepage />} /> 
+            <Route path="/about" element = {<Aboutpage />} />
+            <Route path="/faq" element = {<FAQ />} />
+            <Route path="/privacy-policy" element = {<PrivacyPolicy />} />
+            <Route path="/quick-enquiry" element = {<QuickEnquiry/>} />
+            <Route path="/terms-and-conditions" element = {<TermsAndConditions/>} />
+            <Route path="/about" element = {<Aboutpage />} />
+            <Route path="/academies" element ={<Academies />} />
+            <Route path = "/academies/:id" element = {<AcademyDetails/>} />
+            <Route path = "contact" element = {<Contact />} />
+            <Route path = "/dance-styles" element = {<DanceStyles />} />
+            <Route path = "/events" element = {<Events />} />  
+            <Route path = "/login" element = {<Login />} />
+            <Route path = "/forget-password" element = {<ForgotPassword />  } />
+            <Route path = "/student/register" element = {<StudentRegister />} />
+            <Route path="/academy/register" element ={<AcademyRegister />} />
+            <Route path = "/student/dashboard" element = {<Dashboard />} />
+            <Route path ="/student/academies" element = {<Academy /> } />
+           <Route path="/student/academy-details" element={<AcademyDetail />}/>
+           <Route path = "/student/applications" element = {<Applications />} />
+            <Route path = "/student/apply" element = {<Apply />} />
+            <Route path = "/student/appointments" element = {<Appointments />} />
+            <Route path = "/student/dance-styles"element = {<DanceStyle />} />
+            <Route path="student/edit-profile" element = {<EditProfile />} />
+            <Route path = "/student/payment" element = {<Payments />} />
+            <Route path = "/student/profile" element = {<StudentProfile />} />
+            <Route path = "academy/dashboard" element = {<AcademyDashboard />} />
+            <Route path = "/academy/applications" element = {<AcademyApplications />} />
+            <Route path = "/academy/appointments" element={<AcademyAppointments />} />
+            <Route path = "/academy/attendance" element = {<AcademyAttendance   />} />
+            <Route path = "/academy/payments" element = {<AcademyPayments   />} />
+            <Route path = "/academy/schedules" element={<AcademySchedules />} />
+            <Route path = "/academy/students" element = {<AcademyStudents />} />
+            <Route path = "academy/dance-styles" element = {<AcademyDanceStyles />} />
+        </Routes>
+    );
+}
+export default AppRoutes;

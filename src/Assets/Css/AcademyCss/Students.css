@@ -1,0 +1,181 @@
+/* =========================================
+   ACADEMY STUDENTS PAGE
+========================================= */
+
+.academy-students-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #fdfaff;
+  color: #2d1c36;
+}
+
+/* =========================================
+   MAIN CONTENT
+========================================= */
+
+.academy-students-main {
+  width: 100%;
+  max-width: 1300px;
+  margin: 0 auto;
+  padding: 45px 28px 60px;
+  box-sizing: border-box;
+  flex: 1;
+}
+
+.academy-students-header {
+  margin-bottom: 30px;
+}
+
+.academy-students-title {
+  margin-bottom: 10px !important;
+  color: #3b174d;
+  font-family: Georgia, serif !important;
+  font-size: 2rem !important;
+  font-weight: 700 !important;
+}
+
+.academy-students-description {
+  color: #5d4868;
+  font-size: 0.95rem !important;
+  line-height: 1.6 !important;
+}
+
+/* =========================================
+   STUDENTS TABLE
+========================================= */
+
+.academy-students-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  border: 1px solid #e7d7ee;
+  border-radius: 12px !important;
+  background: #ffffff !important;
+  box-shadow: 0 5px 20px rgba(45, 28, 54, 0.06) !important;
+}
+
+.academy-students-table-wrap .MuiTable-root {
+  min-width: 1000px;
+  border-collapse: collapse;
+}
+
+.academy-students-table-wrap .MuiTableHead-root {
+  background: #f6eef9;
+}
+
+.academy-students-table-wrap
+  .MuiTableHead-root
+  .MuiTableCell-root {
+  padding: 18px 17px;
+  color: #3b174d;
+  font-size: 0.85rem;
+  font-weight: 700;
+  white-space: nowrap;
+  border-bottom: 1px solid #e7d7ee;
+}
+
+.academy-students-table-wrap
+  .MuiTableBody-root
+  .MuiTableCell-root {
+  padding: 19px 17px;
+  color: #2d1c36;
+  font-size: 0.87rem;
+  border-bottom: 1px solid #f0e7f3;
+  vertical-align: middle;
+  white-space: nowrap;
+}
+
+.academy-students-table-wrap
+  .MuiTableBody-root
+  .MuiTableRow-root:last-child
+  .MuiTableCell-root {
+  border-bottom: none;
+}
+
+.academy-students-table-wrap
+  .MuiTableBody-root
+  .MuiTableRow-root {
+  transition: background-color 0.2s ease;
+}
+
+.academy-students-table-wrap
+  .MuiTableBody-root
+  .MuiTableRow-root:hover {
+  background: #fdfaff;
+}
+
+/* =========================================
+   STUDENT STATUS LABELS
+========================================= */
+
+.academy-student-status {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 75px;
+  padding: 7px 14px;
+  border-radius: 20px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.academy-student-status-active {
+  background: #e7f5eb;
+  color: #267442;
+}
+
+.academy-student-status-on-hold {
+  background: #fff4df;
+  color: #94620d;
+}
+
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 900px) {
+  .academy-students-main {
+    padding: 35px 22px 45px;
+  }
+
+  .academy-students-title {
+    font-size: 1.8rem !important;
+  }
+}
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 600px) {
+  .academy-students-main {
+    padding: 28px 15px 40px;
+  }
+
+  .academy-students-header {
+    margin-bottom: 22px;
+  }
+
+  .academy-students-title {
+    font-size: 1.6rem !important;
+  }
+
+  .academy-students-description {
+    font-size: 0.88rem !important;
+  }
+
+  .academy-students-table-wrap {
+    border-radius: 9px !important;
+  }
+}
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .academy-students-table-wrap .MuiTableRow-root {
+    transition: none !important;
+  }
+}

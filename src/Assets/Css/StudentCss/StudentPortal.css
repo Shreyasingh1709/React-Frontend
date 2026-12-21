@@ -1,0 +1,398 @@
+
+/* =========================================
+   STUDENT NAVBAR
+========================================= */
+
+.student-navbar {
+  width: 100%;
+  min-height: 80px;
+  padding: 5px 4%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  box-sizing: border-box;
+  background: #ffffff;
+  border-bottom: 1px solid #e7d7ee;
+  box-shadow: 0 3px 12px rgba(45, 28, 54, 0.06);
+  position: relative;
+  z-index: 100;
+}
+
+.student-navbar-logo {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.student-navbar-logo img {
+  display: block;
+  width: 100px;
+  height: 70px;
+  object-fit: contain;
+}
+
+/* NAVIGATION LINKS */
+
+.student-nav-links {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: clamp(10px, 1.5vw, 22px);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.student-nav-links li {
+  list-style: none;
+}
+
+.student-nav-links a {
+  display: inline-block;
+  padding: 10px 0;
+  color: #3b174d;
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: color 0.2s ease;
+}
+
+.student-nav-links a:hover,
+.student-nav-links a.student-nav-active {
+  color: #8f47ad;
+}
+
+.student-nav-links a.student-nav-active {
+  border-bottom: 2px solid #63267b;
+}
+
+.student-logout-link {
+    background: var(--taalora-gradient) !important;
+    color: #ffffff !important;
+    box-shadow: var(--taalora-glow);
+    border: none;
+    border-radius: 9px;
+
+    padding: 12px 30px;
+    min-width: 120px;
+    text-align: center;
+
+    font-weight: 700;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+/* MOBILE MENU BUTTON */
+
+.student-menu-toggle {
+  display: none;
+  width: 42px;
+  height: 42px;
+  padding: 9px;
+  border: 1px solid #e7d7ee;
+  border-radius: 8px;
+  background: #ffffff;
+  cursor: pointer;
+}
+
+.student-menu-toggle span {
+  display: block;
+  width: 100%;
+  height: 2px;
+  margin: 4px 0;
+  background: #63267b;
+  border-radius: 2px;
+}
+
+/* =========================================
+   STUDENT FOOTER
+========================================= */
+
+.student-footer {
+  width: 100%;
+  background: #280e36;
+  color: #ffffff;
+}
+
+.student-footer .footer-container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 48px 24px 35px;
+  display: grid;
+  grid-template-columns: 1.3fr 1fr 1fr;
+  gap: 55px;
+  box-sizing: border-box;
+}
+
+/* FOOTER BRAND */
+
+.student-footer .footer-brand h2 {
+  margin: 0 0 15px;
+  color: #ffffff;
+  font-family: Georgia, serif;
+  font-size: 1.8rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.student-footer .footer-brand p {
+  max-width: 330px;
+  margin: 0;
+  color: #e7d7ee;
+  font-size: 0.95rem;
+  line-height: 1.8;
+}
+
+/* FOOTER COLUMNS */
+
+.student-footer .footer-column h3 {
+  margin: 0 0 18px;
+  color: #ffffff;
+  font-family: Georgia, serif;
+  font-size: 1.15rem;
+  font-weight: 700;
+}
+
+.student-footer .footer-column ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.student-footer .footer-column li {
+  margin-bottom: 11px;
+  list-style: none;
+}
+
+.student-footer .footer-column a {
+  color: #e7d7ee;
+  font-size: 0.92rem;
+  line-height: 1.6;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.student-footer .footer-column a:hover {
+  color: #d6a9eb;
+  text-decoration: underline;
+}
+
+/* COPYRIGHT */
+
+.student-footer .footer-bottom {
+  padding: 18px 20px;
+  border-top: 1px solid rgba(255, 255, 255, 0.15);
+  text-align: center;
+}
+
+.student-footer .footer-bottom p {
+  margin: 0;
+  color: #e7d7ee;
+  font-size: 0.88rem;
+}
+
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 1100px) {
+  .student-navbar {
+    padding: 5px 20px;
+  }
+
+  .student-nav-links {
+    gap: 12px;
+  }
+
+  .student-nav-links a {
+    font-size: 0.82rem;
+  }
+
+  .student-footer .footer-container {
+    gap: 30px;
+  }
+}
+
+/* =========================================
+   MOBILE NAVBAR
+========================================= */
+
+@media (max-width: 850px) {
+  .student-navbar {
+    min-height: 75px;
+    flex-wrap: wrap;
+    padding: 5px 18px;
+  }
+
+  .student-menu-toggle {
+    display: block;
+  }
+
+  .student-nav-links {
+    display: none;
+    width: 100%;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    padding: 10px 0 15px;
+  }
+
+  .student-nav-links.menu-open {
+    display: flex;
+  }
+
+  .student-nav-links li {
+    width: 100%;
+  }
+
+  .student-nav-links a {
+    display: block;
+    width: 100%;
+    padding: 12px 10px;
+    box-sizing: border-box;
+    font-size: 0.95rem;
+    white-space: normal;
+  }
+
+  .student-nav-links a.student-nav-active {
+    border-bottom: none;
+    background: #f6eef9;
+    border-radius: 6px;
+  }
+
+  .student-nav-links .student-logout-link {
+    width: fit-content;
+    margin-top: 8px;
+  }
+}
+
+/* =========================================
+   FOOTER RESPONSIVE
+========================================= */
+
+@media (max-width: 700px) {
+  .student-footer .footer-container {
+    grid-template-columns: 1fr 1fr;
+    gap: 35px 25px;
+    padding: 38px 24px 28px;
+  }
+
+  .student-footer .footer-brand {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 480px) {
+  .student-footer .footer-container {
+    grid-template-columns: 1fr;
+    gap: 28px;
+    padding: 35px 22px;
+  }
+
+  .student-footer .footer-brand {
+    grid-column: auto;
+  }
+
+  .student-footer .footer-brand h2 {
+    font-size: 1.6rem;
+  }
+
+  .student-footer .footer-column h3 {
+    margin-bottom: 13px;
+  }
+
+  .student-footer .footer-bottom {
+    padding: 16px 12px;
+  }
+}
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .student-nav-links a,
+  .student-footer .footer-column a {
+    transition: none;
+  }
+}
+
+/* =====================================
+   STUDENT NAVBAR ACTIVE LINK EFFECT
+===================================== */
+
+.student-navbar .student-nav-links > li > a:not(.student-logout-link) {
+  position: relative;
+  transition: all 0.25s ease;
+  border-radius: 9px;
+}
+
+/* ACTIVE PAGE */
+.student-navbar .student-nav-links > li > a.student-nav-active:not(.student-logout-link) {
+  color: #7626b8 !important;
+  font-weight: 800 !important;
+  background-color: #f3e5fa !important;
+}
+
+/* ACTIVE UNDERLINE */
+.student-navbar .student-nav-links > li > a.student-nav-active:not(.student-logout-link)::after {
+  content: "";
+  position: absolute;
+  bottom: 3px;
+  left: 18%;
+  width: 64%;
+  height: 3px;
+  border-radius: 10px;
+  background: linear-gradient(
+    110deg,
+    #f472b6,
+    #c052c9,
+    #7626b8
+  );
+  transform: scaleX(1);
+}
+
+/* HOVER EFFECT */
+.student-navbar .student-nav-links > li > a:not(.student-logout-link):hover {
+  color: #7626b8 !important;
+  background-color: #f3e5fa !important;
+}
+
+/* HOVER UNDERLINE */
+.student-navbar .student-nav-links > li > a:not(.student-logout-link)::after {
+  transition: transform 0.25s ease;
+  transform: scaleX(0);
+  transform-origin: center;
+}
+
+.student-navbar .student-nav-links > li > a:not(.student-logout-link):hover::after {
+  transform: scaleX(1);
+}
+
+/* KEEP ACTIVE UNDERLINE VISIBLE */
+.student-navbar .student-nav-links > li > a.student-nav-active:not(.student-logout-link):hover::after {
+  transform: scaleX(1);
+}
+/* MATCH PUBLIC NAVBAR TYPOGRAPHY */
+
+.student-navbar .student-nav-links > li > a:not(.student-logout-link) {
+    font-family: inherit !important;
+    font-size: 14px !important;
+    font-weight: 600 !important;
+    letter-spacing: normal !important;
+    text-transform: none !important;
+    line-height: 1.5 !important;
+}
+
+/* ACTIVE NAVIGATION TYPOGRAPHY */
+
+.student-navbar .student-nav-links > li > a.student-nav-active:not(.student-logout-link) {
+    font-family: inherit !important;
+    font-size: 14px !important;
+    font-weight: 800 !important;
+    letter-spacing: normal !important;
+    text-transform: none !important;
+}

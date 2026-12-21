@@ -1,0 +1,193 @@
+
+/* ========================================
+   STUDENT PAYMENTS PAGE
+======================================== */
+
+.student-payments-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #fdfaff;
+  color: #2d1c36;
+}
+
+/* ========================================
+   MAIN CONTENT
+======================================== */
+
+.payments-main {
+  width: 100%;
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 40px 24px 60px;
+  flex: 1;
+  box-sizing: border-box;
+}
+
+/* ========================================
+   PAGE HEADER
+======================================== */
+
+.student-payments-page .page-header {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.student-payments-page .page-header h1 {
+  color: #3b174d;
+  font-size: 34px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.student-payments-page .page-lead {
+  color: #5d4868;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+/* ========================================
+   PAYMENT CARDS
+======================================== */
+
+.payment-card {
+  width: 100%;
+  box-sizing: border-box;
+  background: #ffffff !important;
+  border: 1px solid #e7d7ee;
+  border-radius: 14px !important;
+  padding: 30px;
+  margin-bottom: 30px;
+  box-shadow: 0 5px 20px rgba(59, 23, 77, 0.06) !important;
+}
+
+/* ========================================
+   CARD HEADINGS
+======================================== */
+
+.payment-section-title {
+  color: #3b174d;
+  font-size: 23px !important;
+  font-weight: 700 !important;
+  margin-bottom: 12px !important;
+}
+
+.payment-description {
+  color: #5d4868;
+  font-size: 15px !important;
+  line-height: 1.7 !important;
+}
+
+/* ========================================
+   PAYMENT HISTORY TABLE
+======================================== */
+
+.payment-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  margin-top: 22px;
+  border-radius: 8px;
+}
+
+.payment-table {
+  width: 100%;
+  min-width: 750px;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+/* Table Header */
+
+.payment-table thead {
+  background: #3b174d;
+}
+
+.payment-table thead .MuiTableCell-root {
+  background: #3b174d;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+  padding: 16px;
+  white-space: nowrap;
+  border-bottom: none;
+}
+
+/* Table Body */
+
+.payment-table tbody .MuiTableCell-root {
+  color: #4b3655;
+  font-size: 14px;
+  padding: 16px;
+  border-bottom: 1px solid #e7d7ee;
+}
+
+.payment-table tbody tr:hover {
+  background: #f9f3fb;
+}
+
+.payment-table tbody tr:last-child .MuiTableCell-root {
+  border-bottom: none;
+}
+
+/* ========================================
+   PAYMENT STATUS
+======================================== */
+
+.payment-status {
+  display: inline-block;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.payment-status.paid {
+  background: #e5f5e9;
+  color: #23743a;
+}
+
+.payment-status.pending {
+  background: #fff3d9;
+  color: #956300;
+}
+
+/* ========================================
+   RESPONSIVE DESIGN
+======================================== */
+
+@media (max-width: 768px) {
+  .payments-main {
+    padding: 30px 16px 45px;
+  }
+
+  .student-payments-page .page-header h1 {
+    font-size: 28px;
+  }
+
+  .payment-card {
+    padding: 22px 18px;
+  }
+
+  .payment-section-title {
+    font-size: 21px !important;
+  }
+}
+
+@media (max-width: 480px) {
+  .payments-main {
+    padding: 25px 12px 35px;
+  }
+
+  .student-payments-page .page-header h1 {
+    font-size: 25px;
+  }
+
+  .payment-card {
+    padding: 18px 14px;
+  }
+
+  .payment-description {
+    font-size: 14px !important;
+  }
+}

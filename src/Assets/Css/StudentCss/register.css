@@ -1,0 +1,403 @@
+/* =========================================
+   STUDENT REGISTRATION - FULL SCREEN
+========================================= */
+
+.student-register-page {
+  width: 100%;
+  min-height: 100vh;
+  height: 100vh;
+  padding: 0;
+  display: flex;
+  align-items: stretch;
+  justify-content: stretch;
+  background: #fdfaff;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+/* =========================================
+   MAIN CONTAINER
+========================================= */
+
+.student-register-container {
+  width: 100%;
+  max-width: none;
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  overflow: hidden;
+  background: #ffffff;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+/* =========================================
+   LEFT IMAGE SECTION
+========================================= */
+
+.student-register-image {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: flex-end;
+  padding: clamp(40px, 6vw, 90px);
+  box-sizing: border-box;
+
+  background-image:
+    linear-gradient(
+      180deg,
+      rgba(35, 12, 48, 0.05) 15%,
+      rgba(35, 12, 48, 0.85) 100%
+    ),
+    url("https://images.unsplash.com/photo-1504609813442-a8924e83f76e?auto=format&fit=crop&w=1800&q=90");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.student-register-image-overlay {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 650px;
+  color: #ffffff;
+}
+
+.student-image-heading {
+  margin-bottom: 22px !important;
+  font-family: Georgia, serif !important;
+  font-size: clamp(2.5rem, 4.5vw, 4.5rem) !important;
+  font-weight: 700 !important;
+  line-height: 1.15 !important;
+}
+
+.student-image-description {
+  max-width: 520px;
+  color: #f5eaf9;
+  font-size: clamp(1rem, 1.3vw, 1.2rem) !important;
+  line-height: 1.9 !important;
+}
+
+/* =========================================
+   RIGHT FORM SECTION
+========================================= */
+
+.student-register-form-section {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 35px clamp(30px, 4vw, 70px);
+  box-sizing: border-box;
+  background: #ffffff;
+  overflow-y: auto;
+}
+
+.student-register-form-content {
+  width: 100%;
+  max-width: 540px;
+  margin: auto;
+}
+
+/* =========================================
+   PAGE HEADER
+========================================= */
+
+.student-register-header {
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+.student-register-title {
+  margin-bottom: 10px !important;
+  color: #63267b;
+  font-family: Georgia, serif !important;
+  font-size: clamp(2rem, 2.7vw, 2.6rem) !important;
+  font-weight: 700 !important;
+  line-height: 1.25 !important;
+}
+
+.student-register-subtitle {
+  margin-bottom: 0 !important;
+  color: #5d4868;
+  font-size: 1rem !important;
+  line-height: 1.6 !important;
+}
+
+/* =========================================
+   FORM FIELDS
+========================================= */
+
+.student-register-form {
+  display: flex;
+  flex-direction: column;
+  gap: 17px;
+  width: 100%;
+  max-width: none !important;
+  padding: 30px;
+  box-sizing: border-box;
+  background: #ffffff;
+  border: 1px solid #e7d7ee;
+  border-radius: 14px;
+  box-shadow: 0 6px 22px rgba(45, 28, 54, 0.07);
+}
+
+.student-register-form .MuiFormControl-root {
+  width: 100%;
+}
+
+.student-register-form .MuiOutlinedInput-root {
+  min-height: 56px;
+  border-radius: 8px;
+  background: #ffffff;
+  font-size: 0.95rem;
+}
+
+.student-register-form .MuiOutlinedInput-notchedOutline {
+  border-color: #ccb7d6;
+}
+
+.student-register-form
+.MuiOutlinedInput-root:hover
+.MuiOutlinedInput-notchedOutline {
+  border-color: #8f47ad;
+}
+
+.student-register-form
+.MuiOutlinedInput-root.Mui-focused
+.MuiOutlinedInput-notchedOutline {
+  border-color: #63267b;
+  border-width: 2px;
+}
+
+.student-register-form .MuiInputLabel-root {
+  color: #5d4868;
+}
+
+.student-register-form .MuiInputLabel-root.Mui-focused {
+  color: #63267b;
+}
+
+/* =========================================
+   DATE OF BIRTH FIELD
+========================================= */
+
+.student-date-field {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  gap: 7px;
+}
+
+.student-date-label {
+  display: block;
+  color: #5d4868;
+  font-size: 0.9rem;
+  font-weight: 500;
+  line-height: 1.4;
+}
+
+.student-date-field .MuiFormControl-root {
+  width: 100%;
+}
+
+.student-date-field .MuiOutlinedInput-root {
+  min-height: 56px;
+  border-radius: 8px;
+  background: #ffffff;
+}
+
+.student-date-field .MuiOutlinedInput-notchedOutline {
+  border-color: #ccb7d6;
+}
+
+.student-date-field .MuiOutlinedInput-root:hover
+.MuiOutlinedInput-notchedOutline {
+  border-color: #8f47ad;
+}
+
+.student-date-field .MuiOutlinedInput-root.Mui-focused
+.MuiOutlinedInput-notchedOutline {
+  border-color: #63267b;
+  border-width: 2px;
+}
+
+.student-date-field input[type="date"] {
+  padding: 16.5px 14px;
+  box-sizing: border-box;
+  font-family: inherit;
+  font-size: 0.95rem;
+}
+
+/* =========================================
+   REGISTER BUTTON
+========================================= */
+
+.student-register-button.MuiButton-root {
+  min-height: 54px;
+  margin-top: 5px;
+  border-radius: 8px;
+  background-color: #63267b;
+  color: #ffffff;
+  font-size: 1.05rem;
+  font-weight: 600;
+  text-transform: none;
+  box-shadow: 0 5px 14px rgba(99, 38, 123, 0.2);
+  transition:
+    background-color 0.25s ease,
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.student-register-button.MuiButton-root:hover {
+  background-color: #49195c;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(99, 38, 123, 0.28);
+}
+
+/* =========================================
+   LOGIN LINK AND ALERTS
+========================================= */
+
+.student-login-link {
+  margin-top: 22px !important;
+  color: #5d4868;
+  font-size: 0.95rem !important;
+  text-align: center;
+}
+
+.student-login-link a {
+  color: #63267b;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.student-login-link a:hover {
+  color: #49195c;
+  text-decoration: underline;
+}
+
+.student-register-alert {
+  margin-bottom: 16px;
+  border-radius: 8px !important;
+}
+
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 900px) {
+  .student-register-page {
+    height: auto;
+    min-height: 100vh;
+    overflow: auto;
+  }
+
+  .student-register-container {
+    min-height: 100vh;
+    grid-template-columns: 0.85fr 1.15fr;
+  }
+
+  .student-register-image {
+    padding: 35px;
+  }
+
+  .student-register-form-section {
+    padding: 30px 22px;
+  }
+
+  .student-register-form {
+    padding: 24px;
+  }
+}
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 650px) {
+  .student-register-container {
+    min-height: 100vh;
+    grid-template-columns: 1fr;
+  }
+
+  .student-register-image {
+    min-height: 260px;
+    padding: 30px 25px;
+    background-position: center 40%;
+  }
+
+  .student-image-heading {
+    margin-bottom: 10px !important;
+    font-size: 2rem !important;
+  }
+
+  .student-image-description {
+    font-size: 0.95rem !important;
+    line-height: 1.6 !important;
+  }
+
+  .student-register-form-section {
+    padding: 35px 22px;
+    overflow: visible;
+  }
+
+  .student-register-form-content {
+    max-width: 480px;
+  }
+
+  .student-register-title {
+    font-size: 2rem !important;
+  }
+
+  .student-register-subtitle {
+    font-size: 0.95rem !important;
+  }
+
+  .student-register-form {
+    gap: 15px;
+    padding: 24px 20px;
+  }
+
+  .student-register-form .MuiOutlinedInput-root {
+    min-height: 54px;
+  }
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 380px) {
+  .student-register-image {
+    min-height: 230px;
+    padding: 22px;
+  }
+
+  .student-register-form-section {
+    padding: 28px 15px;
+  }
+
+  .student-register-form {
+    padding: 20px 16px;
+  }
+
+  .student-register-title {
+    font-size: 1.75rem !important;
+  }
+}
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .student-register-button.MuiButton-root {
+    transition: none !important;
+  }
+
+  .student-register-button.MuiButton-root:hover {
+    transform: none;
+  }
+}

@@ -1,0 +1,201 @@
+/* =========================================
+   ACADEMY APPOINTMENTS PAGE
+========================================= */
+
+.academy-appointments-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #fdfaff;
+  color: #2d1c36;
+}
+
+/* =========================================
+   MAIN CONTENT
+========================================= */
+
+.academy-appointments-main {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 45px 28px 60px;
+  box-sizing: border-box;
+  flex: 1;
+}
+
+.academy-appointments-header {
+  margin-bottom: 30px;
+}
+
+.academy-appointments-title {
+  margin-bottom: 10px !important;
+  color: #3b174d;
+  font-family: Georgia, serif !important;
+  font-size: 2rem !important;
+  font-weight: 700 !important;
+}
+
+.academy-appointments-description {
+  color: #5d4868;
+  font-size: 0.95rem !important;
+  line-height: 1.6 !important;
+}
+
+/* =========================================
+   APPOINTMENTS TABLE
+========================================= */
+
+.academy-appointments-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  border: 1px solid #e7d7ee;
+  border-radius: 12px !important;
+  background: #ffffff !important;
+  box-shadow: 0 5px 20px rgba(45, 28, 54, 0.06) !important;
+}
+
+.academy-appointments-table-wrap .MuiTable-root {
+  min-width: 800px;
+  border-collapse: collapse;
+}
+
+.academy-appointments-table-wrap .MuiTableHead-root {
+  background: #f6eef9;
+}
+
+.academy-appointments-table-wrap
+  .MuiTableHead-root
+  .MuiTableCell-root {
+  padding: 18px 16px;
+  color: #3b174d;
+  font-size: 0.88rem;
+  font-weight: 700;
+  white-space: nowrap;
+  border-bottom: 1px solid #e7d7ee;
+}
+
+.academy-appointments-table-wrap
+  .MuiTableBody-root
+  .MuiTableCell-root {
+  padding: 18px 16px;
+  color: #2d1c36;
+  font-size: 0.9rem;
+  border-bottom: 1px solid #f0e7f3;
+  vertical-align: middle;
+}
+
+.academy-appointments-table-wrap
+  .MuiTableBody-root
+  .MuiTableRow-root:last-child
+  .MuiTableCell-root {
+  border-bottom: none;
+}
+
+.academy-appointments-table-wrap
+  .MuiTableBody-root
+  .MuiTableRow-root {
+  transition: background-color 0.2s ease;
+}
+
+.academy-appointments-table-wrap
+  .MuiTableBody-root
+  .MuiTableRow-root:hover {
+  background: #fdfaff;
+}
+
+/* =========================================
+   CONTACT INFORMATION
+========================================= */
+
+.appointment-contact {
+  color: #5d4868;
+  font-size: 0.85rem !important;
+  line-height: 1.8 !important;
+  white-space: nowrap;
+}
+
+/* =========================================
+   APPOINTMENT STATUS
+========================================= */
+
+.appointment-status {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6px 13px;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+/* Confirmed */
+
+.appointment-status-confirmed {
+  background: #e7f5eb;
+  color: #267442;
+}
+
+/* Requested */
+
+.appointment-status-requested {
+  background: #fff4df;
+  color: #94620d;
+}
+
+/* Rescheduled */
+
+.appointment-status-rescheduled {
+  background: #eee7f8;
+  color: #63267b;
+}
+
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 900px) {
+  .academy-appointments-main {
+    padding: 35px 22px 45px;
+  }
+
+  .academy-appointments-title {
+    font-size: 1.8rem !important;
+  }
+}
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 600px) {
+  .academy-appointments-main {
+    padding: 28px 15px 40px;
+  }
+
+  .academy-appointments-header {
+    margin-bottom: 22px;
+  }
+
+  .academy-appointments-title {
+    font-size: 1.6rem !important;
+  }
+
+  .academy-appointments-description {
+    font-size: 0.88rem !important;
+  }
+
+  .academy-appointments-table-wrap {
+    border-radius: 9px !important;
+  }
+}
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .academy-appointments-table-wrap .MuiTableRow-root {
+    transition: none !important;
+  }
+}

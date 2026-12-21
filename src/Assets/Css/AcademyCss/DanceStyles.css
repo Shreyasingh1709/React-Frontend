@@ -1,0 +1,717 @@
+
+/* =========================================
+   ACADEMY DANCE STYLES - PREMIUM DESIGN
+========================================= */
+
+.academy-dance-styles-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #fdfaff;
+  color: #2d1c36;
+}
+
+.academy-dance-styles-main {
+  width: 100%;
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 35px 30px 70px;
+  box-sizing: border-box;
+  flex: 1;
+}
+
+/* =========================================
+   PREMIUM HERO
+========================================= */
+
+.academy-dance-premium-hero {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  min-height: 410px;
+  overflow: hidden;
+  border-radius: 22px;
+  background: linear-gradient(120deg, #280e36, #63267b);
+  box-shadow: 0 15px 35px rgba(59, 23, 77, 0.13);
+}
+
+.academy-dance-premium-hero-content {
+  position: relative;
+  z-index: 2;
+  align-self: center;
+  padding: 48px 25px 48px 48px;
+}
+
+.academy-dance-premium-chip {
+  height: 30px !important;
+  background: rgba(255, 255, 255, 0.12) !important;
+  color: #f5e8fa !important;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  font-size: 10px !important;
+  font-weight: 700 !important;
+  letter-spacing: 1.2px;
+  margin-bottom: 24px !important;
+}
+
+.academy-dance-premium-chip .MuiChip-icon {
+  color: #e9c8f7 !important;
+}
+
+.academy-dance-premium-title {
+  color: #ffffff !important;
+  font-family: Georgia, serif !important;
+  font-size: clamp(2.2rem, 3.8vw, 3.5rem) !important;
+  font-weight: 700 !important;
+  line-height: 1.17 !important;
+  margin-bottom: 20px !important;
+}
+
+.academy-dance-premium-description {
+  max-width: 460px;
+  color: #e8d8ed !important;
+  font-size: 14px !important;
+  line-height: 1.9 !important;
+  margin-bottom: 27px !important;
+}
+
+.academy-dance-premium-button {
+  background: #ffffff !important;
+  color: #63267b !important;
+  border-radius: 8px !important;
+  padding: 11px 22px !important;
+  font-size: 13px !important;
+  font-weight: 700 !important;
+  text-transform: none !important;
+  box-shadow: none !important;
+  transition: all 0.25s ease !important;
+}
+
+.academy-dance-premium-button:hover {
+  background: #f0e2f5 !important;
+  transform: translateY(-2px);
+}
+
+.academy-dance-premium-hero-image {
+  position: relative;
+  min-height: 410px;
+  overflow: hidden;
+}
+
+.academy-dance-premium-hero-image::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(
+    90deg,
+    #49205b 0%,
+    rgba(73, 32, 91, 0.25) 35%,
+    rgba(40, 14, 54, 0.02) 100%
+  );
+}
+
+.academy-dance-premium-hero-image img {
+  width: 100%;
+  height: 100%;
+  min-height: 410px;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+
+.academy-dance-hero-decoration {
+  position: absolute;
+  z-index: 2;
+  right: 25px;
+  bottom: 25px;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.17);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  backdrop-filter: blur(8px);
+}
+
+.academy-dance-hero-decoration svg {
+  font-size: 25px;
+}
+
+/* =========================================
+   WELCOME HEADING
+========================================= */
+
+.academy-dance-welcome {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 48px;
+  margin-bottom: 25px;
+}
+
+.academy-dance-eyebrow {
+  color: #8f47ad !important;
+  font-size: 10px !important;
+  font-weight: 800 !important;
+  letter-spacing: 2px;
+  margin-bottom: 9px !important;
+}
+
+.academy-dance-section-title {
+  color: #3b174d !important;
+  font-family: Georgia, serif !important;
+  font-size: 29px !important;
+  font-weight: 700 !important;
+  margin-bottom: 8px !important;
+}
+
+.academy-dance-section-description {
+  color: #786780 !important;
+  font-size: 13px !important;
+  line-height: 1.7 !important;
+}
+
+/* =========================================
+   STATISTICS
+========================================= */
+
+.academy-dance-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin-bottom: 45px;
+}
+
+.academy-dance-stat-card {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 22px !important;
+  background: #ffffff !important;
+  border: 1px solid #e9dced !important;
+  border-radius: 13px !important;
+  box-shadow: 0 5px 18px rgba(59, 23, 77, 0.04) !important;
+  transition: all 0.25s ease;
+}
+
+.academy-dance-stat-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(59, 23, 77, 0.09) !important;
+}
+
+.academy-dance-stat-icon {
+  width: 49px;
+  height: 49px;
+  border-radius: 12px;
+  background: #f2e8f7;
+  color: #63267b;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.academy-dance-stat-icon svg {
+  font-size: 25px;
+}
+
+.academy-dance-stat-number {
+  color: #3b174d !important;
+  font-size: 25px !important;
+  font-weight: 800 !important;
+  line-height: 1.2 !important;
+}
+
+.academy-dance-stat-label {
+  color: #817087 !important;
+  font-size: 12px !important;
+  margin-top: 4px !important;
+}
+
+/* =========================================
+   COLLECTION HEADING
+========================================= */
+
+.academy-dance-collection-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 22px;
+}
+
+.academy-dance-collection-title {
+  color: #3b174d !important;
+  font-family: Georgia, serif !important;
+  font-size: 24px !important;
+  font-weight: 700 !important;
+  margin-bottom: 6px !important;
+}
+
+.academy-dance-collection-subtitle {
+  color: #82718a !important;
+  font-size: 13px !important;
+}
+
+/* =========================================
+   DANCE COLLECTION GRID
+========================================= */
+
+.academy-dance-collection-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+  margin-bottom: 65px;
+}
+
+/* =========================================
+   INDIVIDUAL DANCE CARDS
+========================================= */
+
+.academy-dance-premium-card {
+  overflow: hidden;
+  border: 1px solid #eaddec !important;
+  border-radius: 15px !important;
+  background: #ffffff !important;
+  box-shadow: 0 5px 20px rgba(59, 23, 77, 0.045) !important;
+  transition: transform 0.3s ease, box-shadow 0.3s ease !important;
+}
+
+.academy-dance-premium-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 14px 30px rgba(59, 23, 77, 0.12) !important;
+}
+
+.academy-dance-card-image {
+  position: relative;
+  height: 220px;
+  overflow: hidden;
+  background: #eee3f2;
+}
+
+.academy-dance-card-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  transition: transform 0.5s ease;
+}
+
+.academy-dance-premium-card:hover
+.academy-dance-card-image img {
+  transform: scale(1.06);
+}
+
+.academy-dance-premium-level {
+  position: absolute !important;
+  top: 15px;
+  left: 15px;
+  height: 27px !important;
+  font-size: 10px !important;
+  font-weight: 700 !important;
+  border-radius: 20px !important;
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  backdrop-filter: blur(8px);
+}
+
+.academy-dance-premium-level-beginner {
+  background: rgba(232, 245, 236, 0.95) !important;
+  color: #287344 !important;
+}
+
+.academy-dance-premium-level-intermediate {
+  background: rgba(255, 243, 223, 0.95) !important;
+  color: #94620d !important;
+}
+
+.academy-dance-premium-level-advanced {
+  background: rgba(244, 232, 248, 0.95) !important;
+  color: #71318a !important;
+}
+
+.academy-dance-card-number {
+  position: absolute;
+  right: 15px;
+  bottom: 12px;
+  color: rgba(255, 255, 255, 0.85);
+  font-family: Georgia, serif;
+  font-size: 27px;
+  font-weight: 700;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
+}
+
+.academy-dance-card-content {
+  padding: 22px !important;
+}
+
+.academy-dance-card-category {
+  color: #9a6aac !important;
+  font-size: 9px !important;
+  font-weight: 800 !important;
+  letter-spacing: 1.7px;
+  margin-bottom: 7px !important;
+}
+
+.academy-dance-card-title {
+  color: #3b174d !important;
+  font-family: Georgia, serif !important;
+  font-size: 22px !important;
+  font-weight: 700 !important;
+  margin-bottom: 8px !important;
+}
+
+.academy-dance-card-instructor {
+  color: #795e84 !important;
+  font-size: 12px !important;
+  font-weight: 600 !important;
+  margin-bottom: 12px !important;
+}
+
+.academy-dance-card-description {
+  min-height: 72px;
+  color: #796c80 !important;
+  font-size: 12px !important;
+  line-height: 1.8 !important;
+}
+
+.academy-dance-card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 15px;
+  margin-top: 16px;
+  border-top: 1px solid #eee5f1;
+}
+
+.academy-dance-card-footer-text {
+  color: #63267b !important;
+  font-size: 11px !important;
+  font-weight: 700 !important;
+}
+
+.academy-dance-card-arrow {
+  color: #8f47ad;
+  font-size: 20px !important;
+  transition: transform 0.2s ease;
+}
+
+.academy-dance-premium-card:hover
+.academy-dance-card-arrow {
+  transform: translateX(4px);
+}
+
+/* =========================================
+   ADD NEW STYLE SECTION
+========================================= */
+
+.academy-add-style-section {
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  gap: 35px;
+  align-items: center;
+  padding: 40px;
+  background: linear-gradient(135deg, #f4eaf8, #fcf8fd);
+  border: 1px solid #eadced;
+  border-radius: 20px;
+}
+
+.academy-add-style-intro {
+  padding: 15px;
+}
+
+.academy-add-style-icon {
+  width: 55px;
+  height: 55px;
+  border-radius: 14px;
+  background: #63267b;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 25px;
+  box-shadow: 0 7px 18px rgba(99, 38, 123, 0.2);
+}
+
+.academy-add-style-icon svg {
+  font-size: 29px;
+}
+
+.academy-add-style-eyebrow {
+  color: #8f47ad !important;
+  font-size: 10px !important;
+  font-weight: 800 !important;
+  letter-spacing: 1.8px;
+  margin-bottom: 12px !important;
+}
+
+.academy-add-style-title {
+  color: #3b174d !important;
+  font-family: Georgia, serif !important;
+  font-size: 30px !important;
+  font-weight: 700 !important;
+  line-height: 1.3 !important;
+  margin-bottom: 15px !important;
+}
+
+.academy-add-style-description {
+  max-width: 390px;
+  color: #786780 !important;
+  font-size: 13px !important;
+  line-height: 1.9 !important;
+}
+
+.academy-add-style-form-card {
+  padding: 28px !important;
+  background: #ffffff !important;
+  border: 1px solid #eadced !important;
+  border-radius: 15px !important;
+  box-shadow: 0 8px 25px rgba(59, 23, 77, 0.06) !important;
+}
+
+.academy-add-style-form-heading {
+  color: #3b174d !important;
+  font-size: 18px !important;
+  font-weight: 700 !important;
+  margin-bottom: 6px !important;
+}
+
+.academy-add-style-form-subheading {
+  color: #8a7891 !important;
+  font-size: 12px !important;
+  margin-bottom: 22px !important;
+}
+
+/* =========================================
+   FORM FIELDS
+========================================= */
+
+.academy-dance-premium-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.academy-dance-premium-form .MuiOutlinedInput-root {
+  background: #ffffff;
+  border-radius: 8px;
+  font-size: 13px;
+}
+
+.academy-dance-premium-form .MuiOutlinedInput-notchedOutline {
+  border-color: #d9c9e1;
+}
+
+.academy-dance-premium-form .MuiOutlinedInput-root:hover
+.MuiOutlinedInput-notchedOutline {
+  border-color: #8f47ad;
+}
+
+.academy-dance-premium-form .MuiOutlinedInput-root.Mui-focused
+.MuiOutlinedInput-notchedOutline {
+  border-color: #63267b;
+  border-width: 2px;
+}
+
+.academy-dance-premium-form .MuiInputLabel-root {
+  color: #75617e;
+  font-size: 13px;
+}
+
+.academy-dance-premium-form .MuiInputLabel-root.Mui-focused {
+  color: #63267b;
+}
+
+.academy-dance-premium-form .MuiInputBase-input {
+  color: #3b174d;
+}
+
+.academy-dance-styles-alert {
+  margin-bottom: 18px;
+  border-radius: 8px !important;
+  font-size: 13px !important;
+}
+
+/* =========================================
+   SUBMIT BUTTON
+========================================= */
+
+.academy-add-style-submit {
+  min-height: 47px;
+  margin-top: 4px !important;
+  background: #63267b !important;
+  color: #ffffff !important;
+  border-radius: 8px !important;
+  font-size: 13px !important;
+  font-weight: 700 !important;
+  text-transform: none !important;
+  box-shadow: none !important;
+  transition: all 0.25s ease !important;
+}
+
+.academy-add-style-submit:hover {
+  background: #49195c !important;
+  box-shadow: 0 6px 15px rgba(99, 38, 123, 0.2) !important;
+  transform: translateY(-2px);
+}
+
+/* =========================================
+   RESPONSIVE - TABLET
+========================================= */
+
+@media (max-width: 1000px) {
+  .academy-dance-premium-hero {
+    min-height: 350px;
+  }
+
+  .academy-dance-premium-hero-image,
+  .academy-dance-premium-hero-image img {
+    min-height: 350px;
+  }
+
+  .academy-dance-collection-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .academy-add-style-section {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding: 28px;
+  }
+
+  .academy-add-style-intro {
+    padding: 5px;
+  }
+}
+
+/* =========================================
+   RESPONSIVE - MOBILE
+========================================= */
+
+@media (max-width: 650px) {
+  .academy-dance-styles-main {
+    padding: 22px 16px 45px;
+  }
+
+  .academy-dance-premium-hero {
+    grid-template-columns: 1fr;
+    border-radius: 15px;
+  }
+
+  .academy-dance-premium-hero-content {
+    padding: 32px 24px 25px;
+  }
+
+  .academy-dance-premium-title {
+    font-size: 2.35rem !important;
+  }
+
+  .academy-dance-premium-description {
+    font-size: 13px !important;
+  }
+
+  .academy-dance-premium-hero-image {
+    min-height: 230px;
+    height: 230px;
+  }
+
+  .academy-dance-premium-hero-image img {
+    min-height: 230px;
+    height: 230px;
+  }
+
+  .academy-dance-premium-hero-image::before {
+    background: linear-gradient(
+      180deg,
+      rgba(40, 14, 54, 0.05),
+      rgba(40, 14, 54, 0.15)
+    );
+  }
+
+  .academy-dance-hero-decoration {
+    bottom: 15px;
+    right: 15px;
+  }
+
+  .academy-dance-welcome {
+    margin-top: 35px;
+  }
+
+  .academy-dance-section-title {
+    font-size: 25px !important;
+  }
+
+  .academy-dance-stats {
+    grid-template-columns: 1fr;
+    gap: 12px;
+    margin-bottom: 35px;
+  }
+
+  .academy-dance-stat-card {
+    padding: 16px !important;
+  }
+
+  .academy-dance-collection-title {
+    font-size: 21px !important;
+  }
+
+  .academy-dance-collection-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+    margin-bottom: 45px;
+  }
+
+  .academy-dance-card-image {
+    height: 235px;
+  }
+
+  .academy-add-style-section {
+    padding: 20px;
+    border-radius: 14px;
+  }
+
+  .academy-add-style-title {
+    font-size: 25px !important;
+  }
+
+  .academy-add-style-form-card {
+    padding: 20px !important;
+  }
+}
+
+@media (max-width: 380px) {
+  .academy-dance-styles-main {
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+
+  .academy-dance-premium-title {
+    font-size: 2rem !important;
+  }
+
+  .academy-dance-card-image {
+    height: 200px;
+  }
+
+  .academy-add-style-form-card {
+    padding: 15px !important;
+  }
+}
+
+/* =========================================
+   ACCESSIBILITY
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .academy-dance-stat-card,
+  .academy-dance-premium-card,
+  .academy-dance-card-image img,
+  .academy-dance-card-arrow,
+  .academy-dance-premium-button,
+  .academy-add-style-submit {
+    transition: none !important;
+    transform: none !important;
+  }
+}

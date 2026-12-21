@@ -1,0 +1,191 @@
+
+/* =========================================
+   EVENTS PAGE
+========================================= */
+
+.events-page {
+    width: 100%;
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 40px 24px 60px;
+}
+
+/* =========================================
+   PAGE HEADER
+========================================= */
+
+.events-page .page-header {
+    margin-bottom: 36px;
+    text-align: center;
+}
+
+.events-page .events-title.MuiTypography-root {
+    margin: 0 0 12px;
+    color: var(--purple-primary);
+    font-family: var(--font-serif);
+    font-size: clamp(1.85rem, 4vw, 2.65rem);
+    font-weight: 700;
+    line-height: 1.2;
+    text-align: center;
+}
+
+.events-page .page-lead.MuiTypography-root {
+    max-width: 680px;
+    margin: 0 auto;
+    color: var(--text-secondary);
+    font-size: 1rem;
+    line-height: 1.7;
+    text-align: center;
+}
+
+/* =========================================
+   EVENT SECTIONS
+========================================= */
+
+.events-page .section-group {
+    margin-bottom: 42px;
+}
+
+.events-page .section-group > h2.MuiTypography-root {
+    margin: 0 0 24px;
+    padding-bottom: 12px;
+    border-bottom: 2px solid var(--border-subtle);
+    color: var(--purple-primary);
+    font-family: var(--font-serif);
+    font-size: 1.65rem;
+    font-weight: 700;
+    line-height: 1.4;
+}
+
+.events-page .section-group > h3.MuiTypography-root {
+    margin: 28px 0 18px;
+    color: var(--text-primary);
+    font-family: var(--font-serif);
+    font-size: 1.25rem;
+    font-weight: 700;
+    line-height: 1.4;
+}
+
+/* =========================================
+   EVENT CARD GRID
+========================================= */
+
+.events-page .card-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+    margin-bottom: 30px;
+}
+
+/* =========================================
+   EVENT CARDS
+========================================= */
+
+.events-page .event-card {
+    min-width: 0;
+    overflow: hidden;
+    background: var(--bg-surface);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-md);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.events-page .event-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-md);
+}
+
+.events-page .event-card > img {
+    display: block;
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+}
+
+/* =========================================
+   CARD BODY
+========================================= */
+
+.events-page .card-body {
+    padding: 20px;
+}
+
+.events-page .card-body h3.MuiTypography-root,
+.events-page .card-body h4.MuiTypography-root {
+    margin: 0 0 12px;
+    color: var(--purple-primary);
+    font-family: var(--font-serif);
+    font-size: 1.3rem;
+    font-weight: 700;
+    line-height: 1.4;
+}
+
+.events-page .card-body p.MuiTypography-root {
+    margin: 0 0 12px;
+    color: var(--text-secondary);
+    font-size: 0.94rem;
+    line-height: 1.7;
+}
+
+.events-page .card-body p:last-child {
+    margin-bottom: 0;
+}
+
+.events-page .card-body strong {
+    color: var(--text-primary);
+    font-weight: 700;
+}
+
+/* =========================================
+   EVENT DATE AND LOCATION
+========================================= */
+
+.events-page .card-body .card-meta.MuiTypography-root {
+    margin-bottom: 14px;
+    color: var(--purple-primary);
+    font-size: 0.9rem;
+    font-weight: 600;
+    line-height: 1.6;
+}
+
+/* =========================================
+   RESPONSIVE LAYOUT
+========================================= */
+
+@media (max-width: 760px) {
+    .events-page {
+        padding: 32px 18px 44px;
+    }
+
+    .events-page .card-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .events-page .event-card > img {
+        height: 220px;
+    }
+
+    .events-page .section-group {
+        margin-bottom: 34px;
+    }
+}
+
+@media (max-width: 480px) {
+    .events-page {
+        padding: 26px 14px 36px;
+    }
+
+    .events-page .card-body {
+        padding: 18px;
+    }
+
+    .events-page .section-group > h2.MuiTypography-root {
+        font-size: 1.4rem;
+    }
+
+    .events-page .section-group > h3.MuiTypography-root {
+        font-size: 1.15rem;
+    }
+}

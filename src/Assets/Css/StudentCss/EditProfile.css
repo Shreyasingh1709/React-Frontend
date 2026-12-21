@@ -1,0 +1,266 @@
+
+/* ========================================
+   STUDENT PROFILE PAGE
+======================================== */
+
+.student-profile-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #fdfaff;
+  color: #2d1c36;
+}
+
+/* ========================================
+   MAIN CONTENT
+======================================== */
+
+.student-profile-main {
+  width: 100%;
+  max-width: 750px;
+  margin: 0 auto;
+  padding: 40px 24px 60px;
+  flex: 1;
+  box-sizing: border-box;
+}
+
+/* ========================================
+   PAGE HEADER
+======================================== */
+
+.student-profile-page .page-header {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.student-profile-page .page-header h1 {
+  color: #3b174d;
+  font-size: 34px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.student-profile-page .page-lead {
+  color: #5d4868;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+/* ========================================
+   PROFILE FORM
+======================================== */
+
+.student-profile-form {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  background: #ffffff;
+  border: 1px solid #e7d7ee;
+  border-radius: 14px;
+  padding: 32px;
+  box-shadow: 0 5px 20px rgba(59, 23, 77, 0.06);
+  box-sizing: border-box;
+}
+
+/* ========================================
+   INPUT FIELDS
+======================================== */
+
+.student-profile-form .MuiFormControl-root {
+  width: 100%;
+  margin: 0;
+}
+
+.student-profile-form .MuiOutlinedInput-root {
+  background: #ffffff;
+  border-radius: 8px;
+  color: #2d1c36;
+}
+
+.student-profile-form .MuiOutlinedInput-notchedOutline {
+  border-color: #ccb7d6;
+}
+
+.student-profile-form .MuiOutlinedInput-root:hover
+.MuiOutlinedInput-notchedOutline {
+  border-color: #8f47ad;
+}
+
+.student-profile-form .MuiOutlinedInput-root.Mui-focused
+.MuiOutlinedInput-notchedOutline {
+  border-color: #63267b;
+  border-width: 2px;
+}
+
+.student-profile-form .MuiInputLabel-root {
+  color: #5d4868;
+}
+
+.student-profile-form .MuiInputLabel-root.Mui-focused {
+  color: #63267b;
+}
+
+.student-profile-form .MuiInputBase-input {
+  font-size: 15px;
+}
+
+.student-profile-form .MuiSelect-select {
+  color: #2d1c36;
+}
+
+/* ========================================
+   DATE OF BIRTH - MATCH OTHER FIELD LABELS
+======================================== */
+
+.date-of-birth-field {
+  position: relative;
+  width: 100%;
+  margin: 0;
+}
+
+.date-of-birth-label {
+  position: absolute;
+  top: -8px;
+  left: 14px;
+  z-index: 2;
+  padding: 0 5px;
+  background: #ffffff;
+  color: #5d4868;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 16px;
+}
+
+.date-of-birth-field .MuiFormControl-root {
+  width: 100%;
+  margin: 0;
+}
+
+.date-of-birth-field .MuiOutlinedInput-root {
+  width: 100%;
+  height: 56px;
+  background: #ffffff;
+  border-radius: 8px;
+  color: #2d1c36;
+}
+
+.date-of-birth-field .MuiOutlinedInput-notchedOutline {
+  border-color: #ccb7d6;
+}
+
+.date-of-birth-field .MuiOutlinedInput-root:hover
+.MuiOutlinedInput-notchedOutline {
+  border-color: #8f47ad;
+}
+
+.date-of-birth-field .MuiOutlinedInput-root.Mui-focused
+.MuiOutlinedInput-notchedOutline {
+  border-color: #63267b;
+  border-width: 2px;
+}
+
+.date-of-birth-field input[type="date"] {
+  padding: 16.5px 14px;
+  box-sizing: border-box;
+  font-size: 15px;
+  color: #2d1c36;
+}
+/* ========================================
+   VALIDATION MESSAGES
+======================================== */
+
+.student-profile-form .MuiFormHelperText-root {
+  color: #d32f2f;
+  font-size: 13px;
+  margin-left: 2px;
+  margin-top: 5px;
+}
+
+.student-profile-form .Mui-error .MuiOutlinedInput-notchedOutline {
+  border-color: #d32f2f;
+}
+
+/* ========================================
+   FORM ACTION BUTTONS
+======================================== */
+
+.profile-form-actions {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-top: 8px;
+}
+
+.profile-save-button {
+  background: #63267b !important;
+  color: #ffffff !important;
+  padding: 11px 25px !important;
+  border-radius: 7px !important;
+  font-size: 15px !important;
+  font-weight: 600 !important;
+  text-transform: none !important;
+  box-shadow: none !important;
+}
+
+.profile-save-button:hover {
+  background: #49195c !important;
+  box-shadow: none !important;
+}
+
+.profile-cancel-button {
+  color: #63267b !important;
+  border: 1px solid #63267b !important;
+  padding: 10px 25px !important;
+  border-radius: 7px !important;
+  font-size: 15px !important;
+  font-weight: 600 !important;
+  text-transform: none !important;
+}
+
+.profile-cancel-button:hover {
+  background: #f6eef9 !important;
+  border-color: #49195c !important;
+}
+
+/* ========================================
+   RESPONSIVE DESIGN
+======================================== */
+
+@media (max-width: 768px) {
+  .student-profile-main {
+    padding: 30px 16px 45px;
+  }
+
+  .student-profile-page .page-header h1 {
+    font-size: 28px;
+  }
+
+  .student-profile-form {
+    padding: 25px 20px;
+    gap: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .student-profile-main {
+    padding: 25px 12px 35px;
+  }
+
+  .student-profile-page .page-header h1 {
+    font-size: 25px;
+  }
+
+  .student-profile-form {
+    padding: 20px 15px;
+  }
+
+  .profile-form-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .profile-save-button,
+  .profile-cancel-button {
+    width: 100%;
+  }
+}

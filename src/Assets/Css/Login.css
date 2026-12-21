@@ -1,0 +1,397 @@
+/* =========================================
+   LOGIN PAGE - FULL SCREEN
+========================================= */
+
+.login-page {
+  width: 100%;
+  min-height: 100vh;
+  height: 100vh;
+  padding: 0;
+  display: flex;
+  align-items: stretch;
+  justify-content: stretch;
+  background: #fdfaff;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+/* =========================================
+   LOGIN LAYOUT
+========================================= */
+
+.login-layout {
+  width: 100%;
+  max-width: none;
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  overflow: hidden;
+  background: #ffffff;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+/* =========================================
+   LEFT IMAGE SECTION
+========================================= */
+
+.login-image {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: flex-end;
+  padding: clamp(40px, 6vw, 90px);
+  box-sizing: border-box;
+
+  background-image:
+    linear-gradient(
+      180deg,
+      rgba(35, 12, 48, 0.05) 15%,
+      rgba(35, 12, 48, 0.85) 100%
+    ),
+    url("https://images.unsplash.com/photo-1504609813442-a8924e83f76e?auto=format&fit=crop&w=1800&q=90");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.login-image-overlay {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 650px;
+  color: #ffffff;
+}
+
+.login-image-heading {
+  margin-bottom: 22px !important;
+  font-family: Georgia, serif !important;
+  font-size: clamp(2.5rem, 4.5vw, 4.5rem) !important;
+  font-weight: 700 !important;
+  line-height: 1.15 !important;
+}
+
+.login-image-description {
+  max-width: 520px;
+  color: #f5eaf9;
+  font-size: clamp(1rem, 1.3vw, 1.2rem) !important;
+  line-height: 1.9 !important;
+}
+
+/* =========================================
+   RIGHT CONTENT SECTION
+========================================= */
+
+.login-content {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 45px clamp(30px, 5vw, 85px);
+  box-sizing: border-box;
+  background: #ffffff;
+  overflow-y: auto;
+}
+
+.login-content-inner {
+  width: 100%;
+  max-width: 520px;
+  margin: auto;
+}
+
+/* =========================================
+   PAGE HEADER
+========================================= */
+
+.login-page .page-header {
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.login-page .login-title.MuiTypography-root {
+  margin-bottom: 12px !important;
+  color: #63267b;
+  font-family: Georgia, serif !important;
+  font-size: clamp(2.2rem, 3vw, 2.8rem) !important;
+  font-weight: 700 !important;
+  line-height: 1.25 !important;
+}
+
+.login-page .page-lead.MuiTypography-root {
+  margin: 0 auto;
+  color: #5d4868;
+  font-size: 1.05rem !important;
+  line-height: 1.7 !important;
+}
+
+/* =========================================
+   LOGIN FORM
+========================================= */
+
+.login-page .login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 100%;
+  padding: 35px;
+  box-sizing: border-box;
+  background: #ffffff;
+  border: 1px solid #e7d7ee;
+  border-radius: 14px;
+  box-shadow: 0 6px 22px rgba(45, 28, 54, 0.07);
+}
+
+.login-page .login-field {
+  width: 100%;
+}
+
+.login-page .login-field .MuiOutlinedInput-root {
+  min-height: 60px;
+  border-radius: 8px;
+  background: #ffffff;
+  font-size: 1rem;
+}
+
+.login-page .login-field .MuiOutlinedInput-notchedOutline {
+  border-color: #ccb7d6;
+}
+
+.login-page .login-field .MuiOutlinedInput-root:hover
+.MuiOutlinedInput-notchedOutline {
+  border-color: #8f47ad;
+}
+
+.login-page .login-field .MuiOutlinedInput-root.Mui-focused
+.MuiOutlinedInput-notchedOutline {
+  border-color: #63267b;
+  border-width: 2px;
+}
+
+.login-page .login-field .MuiInputLabel-root {
+  color: #5d4868;
+  font-size: 1rem;
+}
+
+.login-page .login-field .MuiInputLabel-root.Mui-focused {
+  color: #63267b;
+}
+
+/* =========================================
+   FORGOT PASSWORD
+========================================= */
+
+.login-page .forgot-password {
+  margin: -5px 0 0 !important;
+  text-align: right;
+}
+
+.login-page .forgot-password a {
+  color: #63267b;
+  font-size: 0.95rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.login-page .forgot-password a:hover {
+  color: #49195c;
+  text-decoration: underline;
+}
+
+/* =========================================
+   LOGIN BUTTONS
+========================================= */
+
+.login-page .form-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  width: 100%;
+  margin-top: 8px;
+}
+
+.login-page .login-button.MuiButton-root {
+  width: 100%;
+  min-height: 54px;
+  border-radius: 8px;
+  background-color: #63267b;
+  color: #ffffff;
+  font-size: 1.05rem;
+  font-weight: 600;
+  text-transform: none;
+  box-shadow: 0 5px 14px rgba(99, 38, 123, 0.2);
+  transition:
+    background-color 0.25s ease,
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.login-page .login-button.MuiButton-root:hover {
+  background-color: #49195c;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(99, 38, 123, 0.28);
+}
+
+/* =========================================
+   REGISTRATION AND POLICY CARD
+========================================= */
+
+.login-page .login-card {
+  width: 100%;
+  margin-top: 25px;
+  padding: 25px 28px;
+  box-sizing: border-box;
+  background: #ffffff;
+  border: 1px solid #e7d7ee;
+  border-radius: 12px;
+  box-shadow: 0 5px 14px rgba(45, 28, 54, 0.05);
+}
+
+.login-page .login-card p.MuiTypography-root {
+  margin: 0 0 13px;
+  color: #5d4868;
+  font-size: 0.95rem;
+  line-height: 1.7;
+}
+
+.login-page .login-card p:last-child {
+  margin-bottom: 0;
+}
+
+.login-page .login-card a {
+  color: #63267b;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.login-page .login-card a:hover {
+  color: #49195c;
+  text-decoration: underline;
+}
+
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 900px) {
+  .login-page {
+    height: auto;
+    min-height: 100vh;
+    overflow: auto;
+  }
+
+  .login-layout {
+    min-height: 100vh;
+    grid-template-columns: 0.85fr 1.15fr;
+  }
+
+  .login-image {
+    padding: 35px;
+  }
+
+  .login-content {
+    padding: 35px 25px;
+  }
+
+  .login-page .login-form {
+    padding: 25px;
+  }
+}
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 650px) {
+  .login-layout {
+    min-height: 100vh;
+    grid-template-columns: 1fr;
+  }
+
+  .login-image {
+    min-height: 280px;
+    padding: 30px 25px;
+    background-position: center 40%;
+  }
+
+  .login-image-heading {
+    margin-bottom: 10px !important;
+    font-size: 2rem !important;
+  }
+
+  .login-image-description {
+    font-size: 0.95rem !important;
+    line-height: 1.6 !important;
+  }
+
+  .login-content {
+    padding: 35px 22px;
+    overflow: visible;
+  }
+
+  .login-content-inner {
+    max-width: 480px;
+  }
+
+  .login-page .login-title.MuiTypography-root {
+    font-size: 2rem !important;
+  }
+
+  .login-page .page-lead.MuiTypography-root {
+    font-size: 0.95rem !important;
+  }
+
+  .login-page .login-form {
+    gap: 16px;
+    padding: 25px 20px;
+  }
+
+  .login-page .login-field .MuiOutlinedInput-root {
+    min-height: 55px;
+  }
+
+  .login-page .login-button.MuiButton-root {
+    min-height: 50px;
+  }
+
+  .login-page .login-card {
+    padding: 20px;
+  }
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 380px) {
+  .login-image {
+    min-height: 240px;
+    padding: 22px;
+  }
+
+  .login-content {
+    padding: 28px 15px;
+  }
+
+  .login-page .login-form {
+    padding: 20px 16px;
+  }
+
+  .login-page .login-title.MuiTypography-root {
+    font-size: 1.8rem !important;
+  }
+}
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .login-page .login-button.MuiButton-root {
+    transition: none !important;
+  }
+
+  .login-page .login-button.MuiButton-root:hover {
+    transform: none;
+  }
+}

@@ -1,0 +1,172 @@
+
+/* =========================================
+   DANCE STYLES PAGE
+========================================= */
+
+.dance-styles-page {
+    width: 100%;
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 40px 24px 60px;
+}
+
+/* =========================================
+   PAGE HEADER
+========================================= */
+
+.dance-styles-page .page-header {
+    margin-bottom: 32px;
+    text-align: center;
+}
+
+.dance-styles-page .dance-styles-title.MuiTypography-root {
+    margin: 0 0 12px;
+    color: var(--purple-primary);
+    font-family: var(--font-serif);
+    font-size: clamp(1.85rem, 4vw, 2.65rem);
+    font-weight: 700;
+    line-height: 1.2;
+    text-align: center;
+}
+
+.dance-styles-page .page-lead.MuiTypography-root {
+    max-width: 680px;
+    margin: 0 auto;
+    color: var(--text-secondary);
+    font-size: 1rem;
+    line-height: 1.7;
+    text-align: center;
+}
+
+/* =========================================
+   DANCE STYLE CARD GRID
+========================================= */
+
+.dance-styles-page .card-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+}
+
+/* =========================================
+   INDIVIDUAL CARDS
+========================================= */
+
+.dance-styles-page .dance-style-card {
+    min-width: 0;
+    overflow: hidden;
+    background: var(--bg-surface);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-md);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.dance-styles-page .dance-style-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-md);
+}
+
+.dance-styles-page .dance-style-card > img {
+    display: block;
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+/* =========================================
+   CARD BODY
+========================================= */
+
+.dance-styles-page .card-body {
+    padding: 20px;
+}
+
+.dance-styles-page .card-body h2.MuiTypography-root {
+    margin: 0 0 10px;
+    color: var(--purple-primary);
+    font-family: var(--font-serif);
+    font-size: 1.3rem;
+    font-weight: 700;
+    line-height: 1.4;
+}
+
+.dance-styles-page .card-body p.MuiTypography-root {
+    margin: 0;
+    color: var(--text-secondary);
+    font-size: 0.94rem;
+    line-height: 1.7;
+}
+
+/* =========================================
+   ACADEMY CTA
+========================================= */
+
+.dance-styles-page .dance-styles-cta {
+    margin-top: 36px;
+    text-align: center;
+}
+
+.dance-styles-page .button-link.MuiButton-root {
+    display: inline-flex;
+    min-height: 46px;
+    padding: 11px 24px;
+    background: var(--purple-primary);
+    border-radius: var(--radius-md);
+    color: #ffffff;
+    font-family: var(--font-sans);
+    font-size: 0.95rem;
+    font-weight: 600;
+    text-align: center;
+    text-decoration: none;
+    text-transform: none;
+    box-shadow: none;
+}
+
+.dance-styles-page .button-link.MuiButton-root:hover {
+    background: var(--purple-hover);
+    box-shadow: none;
+}
+
+/* =========================================
+   RESPONSIVE LAYOUT
+========================================= */
+
+@media (max-width: 960px) {
+    .dance-styles-page .card-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 640px) {
+    .dance-styles-page {
+        padding: 32px 18px 44px;
+    }
+
+    .dance-styles-page .card-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .dance-styles-page .dance-style-card > img {
+        height: 220px;
+    }
+
+    .dance-styles-page .dance-styles-cta {
+        margin-top: 28px;
+    }
+}
+
+@media (max-width: 480px) {
+    .dance-styles-page {
+        padding: 26px 14px 36px;
+    }
+
+    .dance-styles-page .card-body {
+        padding: 18px;
+    }
+
+    .dance-styles-page .button-link.MuiButton-root {
+        width: 100%;
+    }
+}

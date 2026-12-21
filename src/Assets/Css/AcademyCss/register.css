@@ -1,0 +1,332 @@
+/* =========================================
+   ACADEMY REGISTRATION PAGE
+========================================= */
+
+.academy-register-page {
+  width: 100%;
+  height: 100vh;
+  min-height: 100vh;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  align-items: stretch;
+  justify-content: center;
+  background: #fdfaff;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+.academy-register-container {
+  width: 100%;
+  height: 100%;
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  overflow: hidden;
+  background: #ffffff;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+/* =========================================
+   LEFT IMAGE SECTION
+========================================= */
+
+.academy-register-image {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  min-height: 100vh;
+  display: flex;
+  align-items: flex-end;
+  padding: clamp(35px, 5vw, 75px);
+  box-sizing: border-box;
+
+  background-image:
+    linear-gradient(
+      180deg,
+      rgba(35, 12, 48, 0.08) 15%,
+      rgba(35, 12, 48, 0.82) 100%
+    ),
+    url("https://images.unsplash.com/photo-1504609813442-a8924e83f76e?auto=format&fit=crop&w=1100&q=85");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.academy-register-image-overlay {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  color: #ffffff;
+}
+
+.academy-image-heading {
+  margin-bottom: 18px !important;
+  font-family: Georgia, serif !important;
+  font-size: clamp(2.2rem, 3.5vw, 3.2rem) !important;
+  font-weight: 700 !important;
+  line-height: 1.2 !important;
+}
+
+.academy-image-description {
+  max-width: 450px;
+  color: #f5eaf9;
+  font-size: 1.05rem !important;
+  line-height: 1.8 !important;
+}
+
+/* =========================================
+   RIGHT FORM SECTION
+========================================= */
+
+.academy-register-form-section {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 35px clamp(30px, 4vw, 65px);
+  box-sizing: border-box;
+  background: #ffffff;
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+
+.academy-register-form-content {
+  width: 100%;
+  max-width: 540px;
+  margin: auto;
+  padding: 20px 0;
+  box-sizing: border-box;
+}
+
+.academy-register-title {
+  margin-bottom: 10px !important;
+  color: #63267b;
+  font-family: Georgia, serif !important;
+  font-size: clamp(1.8rem, 2.5vw, 2.3rem) !important;
+  font-weight: 700 !important;
+  line-height: 1.25 !important;
+}
+
+.academy-register-subtitle {
+  margin-bottom: 25px !important;
+  color: #5d4868;
+  font-size: 0.98rem !important;
+  line-height: 1.6 !important;
+}
+
+/* =========================================
+   FORM FIELDS
+========================================= */
+
+.academy-register-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  width: 100%;
+  max-width: none !important;
+}
+
+.academy-register-form .MuiOutlinedInput-root {
+  border-radius: 8px;
+  background: #ffffff;
+  font-size: 0.95rem;
+}
+
+.academy-register-form .MuiOutlinedInput-notchedOutline {
+  border-color: #ccb7d6;
+}
+
+.academy-register-form
+  .MuiOutlinedInput-root:hover
+  .MuiOutlinedInput-notchedOutline {
+  border-color: #8f47ad;
+}
+
+.academy-register-form
+  .MuiOutlinedInput-root.Mui-focused
+  .MuiOutlinedInput-notchedOutline {
+  border-color: #63267b;
+  border-width: 2px;
+}
+
+.academy-register-form .MuiInputLabel-root {
+  color: #5d4868;
+}
+
+.academy-register-form .MuiInputLabel-root.Mui-focused {
+  color: #63267b;
+}
+
+/* =========================================
+   REGISTER BUTTON
+========================================= */
+
+.academy-register-button {
+  min-height: 50px !important;
+  margin-top: 8px !important;
+  border-radius: 8px !important;
+  background-color: #63267b !important;
+  color: #ffffff !important;
+  font-size: 1rem !important;
+  font-weight: 600 !important;
+  text-transform: none !important;
+  box-shadow: 0 5px 14px rgba(99, 38, 123, 0.2) !important;
+  transition:
+    background-color 0.25s ease,
+    transform 0.25s ease,
+    box-shadow 0.25s ease !important;
+}
+
+.academy-register-button:hover {
+  background-color: #49195c !important;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(99, 38, 123, 0.28) !important;
+}
+
+/* =========================================
+   LOGIN LINK AND ALERTS
+========================================= */
+
+.academy-login-link {
+  margin-top: 22px !important;
+  color: #5d4868;
+  font-size: 0.95rem !important;
+  text-align: center;
+}
+
+.academy-login-link a {
+  color: #63267b;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.academy-login-link a:hover {
+  color: #49195c;
+  text-decoration: underline;
+}
+
+.academy-register-alert {
+  margin-bottom: 16px;
+  border-radius: 8px !important;
+}
+
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 900px) {
+  .academy-register-container {
+    grid-template-columns: 0.9fr 1.1fr;
+  }
+
+  .academy-register-image {
+    padding: 35px;
+  }
+
+  .academy-register-form-section {
+    padding: 30px 28px;
+  }
+
+  .academy-image-heading {
+    font-size: 2.2rem !important;
+  }
+}
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 650px) {
+  .academy-register-page {
+    height: auto;
+    min-height: 100vh;
+    overflow: visible;
+  }
+
+  .academy-register-container {
+    height: auto;
+    min-height: 100vh;
+    grid-template-columns: 1fr;
+    overflow: visible;
+  }
+
+  .academy-register-image {
+    height: 250px;
+    min-height: 250px;
+    padding: 25px;
+    background-position: center 40%;
+  }
+
+  .academy-image-heading {
+    margin-bottom: 8px !important;
+    font-size: 1.9rem !important;
+  }
+
+  .academy-image-description {
+    font-size: 0.9rem !important;
+    line-height: 1.5 !important;
+  }
+
+  .academy-register-form-section {
+    height: auto;
+    min-height: auto;
+    padding: 30px 22px;
+    overflow: visible;
+  }
+
+  .academy-register-form-content {
+    max-width: 520px;
+    padding: 0;
+  }
+
+  .academy-register-title {
+    font-size: 1.8rem !important;
+  }
+
+  .academy-register-subtitle {
+    margin-bottom: 20px !important;
+  }
+
+  .academy-register-form {
+    gap: 14px;
+  }
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 380px) {
+  .academy-register-image {
+    height: 210px;
+    min-height: 210px;
+    padding: 20px;
+  }
+
+  .academy-register-form-section {
+    padding: 25px 16px;
+  }
+
+  .academy-register-title {
+    font-size: 1.55rem !important;
+  }
+}
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .academy-register-button {
+    transition: none !important;
+  }
+
+  .academy-register-button:hover {
+    transform: none;
+  }
+}
